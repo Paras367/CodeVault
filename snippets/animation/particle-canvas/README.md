@@ -40,7 +40,7 @@ O(n^2) link checks: keep `count` under ~150.
 Yes. Pin a version tag:
 
 ```
-https://cdn.jsdelivr.net/gh/USERNAME/REPOSITORY@1.0.0/snippets/animation/particle-canvas/particle-canvas.js
+https://cdn.jsdelivr.net/gh/Paras367/CodeVault/snippets/animation/particle-canvas/particle-canvas.js
 ```
 
 ## Copy / paste
