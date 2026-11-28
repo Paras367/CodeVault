@@ -1,0 +1,17 @@
+{
+  "id": "CVX-OTHER-003",
+  "name": "SQL Pagination & Upsert Patterns",
+  "category": "other",
+  "slug": "sql-pagination-patterns",
+  "language": "SQL",
+  "framework": "PostgreSQL / SQLite",
+  "difficulty": "Intermediate",
+  "description": "Keyset (cursor) pagination, offset pagination, soft-delete view and idempotent upsert. Commented and parameterised.",
+  "files": [
+    "pagination-and-upsert.sql"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/other/sql-pagination-patterns"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "CVX-NODE-003",
+  "name": "Dependency-free Env Validator",
+  "category": "nodejs",
+  "slug": "env-validator",
+  "language": "JavaScript",
+  "framework": "Node.js 18+ (ESM)",
+  "difficulty": "Beginner",
+  "description": "Validate required/typed environment variables without libraries. Collects all problems and throws once.",
+  "files": [
+    "env-validator.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/nodejs/env-validator"
+}

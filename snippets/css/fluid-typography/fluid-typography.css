@@ -1,0 +1,16 @@
+/* CVX-CSS-005 fluid type: min@360px -> max@1280px */
+:root{
+  --cvx-fs-sm:  clamp(.82rem, .79rem + .15vw, .9rem);
+  --cvx-fs-base:clamp(1rem, .96rem + .2vw, 1.125rem);
+  --cvx-fs-lg:  clamp(1.2rem, 1.1rem + .5vw, 1.5rem);
+  --cvx-fs-xl:  clamp(1.5rem, 1.25rem + 1.1vw, 2.1rem);
+  --cvx-fs-3xl: clamp(2rem, 1.4rem + 2.6vw, 3.4rem);
+  --cvx-fs-5xl: clamp(2.6rem, 1.5rem + 4.8vw, 5.5rem);
+}
+.cvx-text-sm{font-size:var(--cvx-fs-sm);line-height:1.5}
+.cvx-text-base{font-size:var(--cvx-fs-base);line-height:1.65}
+.cvx-text-lg{font-size:var(--cvx-fs-lg);line-height:1.5}
+.cvx-text-xl{font-size:var(--cvx-fs-xl);line-height:1.3}
+.cvx-text-3xl{font-size:var(--cvx-fs-3xl);line-height:1.15;letter-spacing:-.01em}
+.cvx-text-5xl{font-size:var(--cvx-fs-5xl);line-height:1.05;letter-spacing:-.02em;font-weight:800}
+.cvx-balance{ text-wrap:balance; }

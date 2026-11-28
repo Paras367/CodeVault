@@ -1,0 +1,17 @@
+{
+  "id": "CVX-CSS-001",
+  "name": "Design Tokens + Light/Dark Theme",
+  "category": "css",
+  "slug": "design-tokens-theme",
+  "language": "CSS",
+  "framework": "Framework-independent",
+  "difficulty": "Beginner",
+  "description": "CSS custom-property token system with light/dark themes via `data-theme`, system preference fallback, and an optional saffron (kesari) accent preset.",
+  "files": [
+    "design-tokens-theme.css"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/css/design-tokens-theme"
+}

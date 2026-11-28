@@ -1,0 +1,19 @@
+/* CVX-CSS-004 buttons */
+.cvx-btn{
+  --cvx-btn-c: var(--cvx-accent,#7c8cff);
+  appearance:none; border:1px solid var(--cvx-btn-c); background:var(--cvx-btn-c);
+  color:var(--cvx-accent-text,#0b0d14); font:600 .95rem/1 var(--cvx-font-sans,system-ui);
+  padding:.75rem 1.25rem; border-radius:var(--cvx-radius-md,12px); cursor:pointer;
+  transition:transform .15s var(--cvx-ease,ease), box-shadow .25s, background .2s;
+}
+.cvx-btn:hover{ transform:translateY(-1px); }
+.cvx-btn:active{ transform:translateY(0) scale(.98); }
+.cvx-btn:focus-visible{ outline:3px solid color-mix(in srgb, var(--cvx-btn-c) 55%, transparent); outline-offset:3px; }
+.cvx-btn[disabled],.cvx-btn[aria-disabled="true"]{ opacity:.45; cursor:not-allowed; transform:none; }
+.cvx-btn--ghost{ background:transparent; color:var(--cvx-btn-c); }
+.cvx-btn--ghost:hover{ background:color-mix(in srgb, var(--cvx-btn-c) 14%, transparent); }
+.cvx-btn--glow{ box-shadow:0 0 0 0 transparent, 0 0 18px color-mix(in srgb, var(--cvx-btn-c) 55%, transparent); }
+.cvx-btn--glow:hover{ box-shadow:0 0 28px color-mix(in srgb, var(--cvx-btn-c) 80%, transparent); }
+.cvx-btn--lg{ padding:1rem 1.8rem; font-size:1.05rem; }
+.cvx-btn--sm{ padding:.5rem .85rem; font-size:.82rem; }
+@media (prefers-reduced-motion:reduce){ .cvx-btn{ transition:none; } }

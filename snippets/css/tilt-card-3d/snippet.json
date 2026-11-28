@@ -1,0 +1,18 @@
+{
+  "id": "CVX-CSS-007",
+  "name": "3D Tilt Card (CSS + 12-line JS)",
+  "category": "css",
+  "slug": "tilt-card-3d",
+  "language": "CSS + JavaScript",
+  "framework": "Framework-independent",
+  "difficulty": "Intermediate",
+  "description": "Pointer-driven 3D tilt with glare. CSS handles perspective and transforms; the tiny JS only sets two CSS variables.",
+  "files": [
+    "tilt-card-3d.css",
+    "tilt-card-3d.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/css/tilt-card-3d"
+}

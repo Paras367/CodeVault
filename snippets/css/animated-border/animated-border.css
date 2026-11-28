@@ -1,0 +1,16 @@
+/* CVX-CSS-003 animated border */
+@property --cvx-angle{ syntax:'<angle>'; initial-value:0deg; inherits:false; }
+.cvx-anim-border{
+  --cvx-bw:2px; --cvx-c1:#ff9933; --cvx-c2:#7c8cff; --cvx-c3:#00e5ff; --cvx-speed:4s;
+  padding:var(--cvx-bw);
+  border-radius:var(--cvx-radius-md,12px);
+  background:conic-gradient(from var(--cvx-angle), var(--cvx-c1), var(--cvx-c2), var(--cvx-c3), var(--cvx-c1));
+  animation:cvx-spin var(--cvx-speed) linear infinite;
+  display:inline-block;
+}
+.cvx-anim-border__inner{
+  background:var(--cvx-surface,#131722); color:var(--cvx-text,#fff);
+  border-radius:calc(var(--cvx-radius-md,12px) - var(--cvx-bw)); padding:1rem 1.25rem;
+}
+@keyframes cvx-spin{ to{ --cvx-angle:360deg; } }
+@media (prefers-reduced-motion:reduce){ .cvx-anim-border{ animation:none; } }

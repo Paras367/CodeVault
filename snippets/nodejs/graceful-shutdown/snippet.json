@@ -1,0 +1,17 @@
+{
+  "id": "CVX-NODE-002",
+  "name": "Graceful Shutdown",
+  "category": "nodejs",
+  "slug": "graceful-shutdown",
+  "language": "JavaScript",
+  "framework": "Node.js 18+ (ESM)",
+  "difficulty": "Intermediate",
+  "description": "Handles SIGINT/SIGTERM: stops accepting connections, runs cleanup hooks (DB, queues) with a hard timeout, and exits with the right code.",
+  "files": [
+    "graceful-shutdown.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/nodejs/graceful-shutdown"
+}

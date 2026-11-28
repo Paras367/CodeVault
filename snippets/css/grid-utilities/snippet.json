@@ -1,0 +1,17 @@
+{
+  "id": "CVX-CSS-012",
+  "name": "Responsive Grid & Stack Utilities",
+  "category": "css",
+  "slug": "grid-utilities",
+  "language": "CSS",
+  "framework": "Framework-independent",
+  "difficulty": "Beginner",
+  "description": "Auto-fit grid, holy-grail layout, stack/cluster/center primitives. No media queries needed for most cases.",
+  "files": [
+    "grid-utilities.css"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/css/grid-utilities"
+}

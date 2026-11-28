@@ -1,0 +1,20 @@
+{
+  "id": "CVX-NUXT-001",
+  "name": "Nuxt Server Route with Validation",
+  "category": "nuxt",
+  "slug": "server-api-handler",
+  "language": "TypeScript",
+  "framework": "Nuxt 3 (Nitro)",
+  "difficulty": "Intermediate",
+  "description": "`server/api/items.post.ts` using `readValidatedBody` + Zod and `createError` for proper status codes.",
+  "files": [
+    "items.post.ts"
+  ],
+  "dependencies": [
+    "nuxt@^3 - https://nuxt.com - MIT",
+    "zod@^3.23 - https://zod.dev - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/nuxt/server-api-handler"
+}

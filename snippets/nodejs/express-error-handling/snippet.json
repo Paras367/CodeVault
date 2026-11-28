@@ -1,0 +1,19 @@
+{
+  "id": "CVX-NODE-004",
+  "name": "Express Error Handling Kit",
+  "category": "nodejs",
+  "slug": "express-error-handling",
+  "language": "JavaScript",
+  "framework": "Express 4/5 (ESM)",
+  "difficulty": "Intermediate",
+  "description": "`AppError`, `asyncHandler`, 404 handler and a central error middleware that returns consistent JSON and hides internals in production.",
+  "files": [
+    "express-error-handling.js"
+  ],
+  "dependencies": [
+    "express@^4.19 or ^5 - https://expressjs.com - MIT (`npm i express`)"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/nodejs/express-error-handling"
+}

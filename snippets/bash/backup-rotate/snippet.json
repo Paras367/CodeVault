@@ -1,0 +1,17 @@
+{
+  "id": "CVX-BASH-001",
+  "name": "Backup with Rotation",
+  "category": "bash",
+  "slug": "backup-rotate",
+  "language": "Bash",
+  "framework": "Bash 4+, tar",
+  "difficulty": "Intermediate",
+  "description": "Creates a timestamped `tar.gz` of a directory and keeps only the newest N archives. Strict mode and quoting throughout.",
+  "files": [
+    "backup-rotate.sh"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/bash/backup-rotate"
+}

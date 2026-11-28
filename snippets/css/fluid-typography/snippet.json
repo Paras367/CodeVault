@@ -1,0 +1,17 @@
+{
+  "id": "CVX-CSS-005",
+  "name": "Fluid Typography Scale",
+  "category": "css",
+  "slug": "fluid-typography",
+  "language": "CSS",
+  "framework": "Framework-independent",
+  "difficulty": "Beginner",
+  "description": "`clamp()`-based type scale that grows smoothly between 360px and 1280px viewports with sensible line-heights.",
+  "files": [
+    "fluid-typography.css"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/css/fluid-typography"
+}

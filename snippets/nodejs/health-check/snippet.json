@@ -1,0 +1,19 @@
+{
+  "id": "CVX-NODE-007",
+  "name": "Health & Readiness Endpoints",
+  "category": "nodejs",
+  "slug": "health-check",
+  "language": "JavaScript",
+  "framework": "Express/Node http (ESM)",
+  "difficulty": "Beginner",
+  "description": "`/healthz` (liveness) and `/readyz` (readiness) with pluggable dependency checks and per-check timeouts.",
+  "files": [
+    "health-check.js"
+  ],
+  "dependencies": [
+    "express@^4.19 or ^5 - https://expressjs.com - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/nodejs/health-check"
+}

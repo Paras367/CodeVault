@@ -1,0 +1,17 @@
+{
+  "id": "CVX-OTHER-001",
+  "name": "WebSocket with Auto-Reconnect & Heartbeat",
+  "category": "other",
+  "slug": "websocket-reconnect",
+  "language": "JavaScript",
+  "framework": "ES module (browser)",
+  "difficulty": "Intermediate",
+  "description": "Reconnecting WebSocket: exponential backoff with jitter, ping/pong heartbeat, message queue while offline and clean `close()`.",
+  "files": [
+    "websocket-reconnect.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/other/websocket-reconnect"
+}

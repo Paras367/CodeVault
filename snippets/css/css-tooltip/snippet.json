@@ -1,0 +1,17 @@
+{
+  "id": "CVX-CSS-008",
+  "name": "Accessible CSS Tooltip",
+  "category": "css",
+  "slug": "css-tooltip",
+  "language": "CSS",
+  "framework": "Framework-independent",
+  "difficulty": "Beginner",
+  "description": "Pure-CSS tooltip using `data-tip`, shown on hover and keyboard focus. Four placements.",
+  "files": [
+    "css-tooltip.css"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/css/css-tooltip"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "CVX-CSS-009",
+  "name": "Custom Scrollbar",
+  "category": "css",
+  "slug": "custom-scrollbar",
+  "language": "CSS",
+  "framework": "Framework-independent",
+  "difficulty": "Beginner",
+  "description": "Themed thin scrollbars using standard `scrollbar-color/width` with a WebKit fallback.",
+  "files": [
+    "custom-scrollbar.css"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/css/custom-scrollbar"
+}

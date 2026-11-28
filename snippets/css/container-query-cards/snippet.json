@@ -1,0 +1,17 @@
+{
+  "id": "CVX-CSS-010",
+  "name": "Container-Query Card Layout",
+  "category": "css",
+  "slug": "container-query-cards",
+  "language": "CSS",
+  "framework": "Framework-independent",
+  "difficulty": "Intermediate",
+  "description": "Cards that switch from stacked to horizontal based on their own container width, not the viewport.",
+  "files": [
+    "container-query-cards.css"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/css/container-query-cards"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "CVX-CLI-001",
+  "name": "Node CLI Template (no deps)",
+  "category": "cli",
+  "slug": "node-cli-template",
+  "language": "JavaScript",
+  "framework": "Node.js 18.3+ (ESM)",
+  "difficulty": "Beginner",
+  "description": "CLI using `node:util.parseArgs`: flags, help text, subcommand dispatch, ANSI colours that disable when not a TTY.",
+  "files": [
+    "node-cli-template.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/cli/node-cli-template"
+}

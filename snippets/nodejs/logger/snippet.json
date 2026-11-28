@@ -1,0 +1,17 @@
+{
+  "id": "CVX-NODE-001",
+  "name": "Zero-dependency JSON Logger",
+  "category": "nodejs",
+  "slug": "logger",
+  "language": "JavaScript",
+  "framework": "Node.js 18+ (ESM)",
+  "difficulty": "Beginner",
+  "description": "Leveled structured logger with child loggers, timestamps, JSON output in production and pretty colours in development. Redacts sensitive keys.",
+  "files": [
+    "logger.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/nodejs/logger"
+}

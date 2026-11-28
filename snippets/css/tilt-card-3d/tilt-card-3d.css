@@ -1,0 +1,15 @@
+/* CVX-CSS-007 tilt card */
+.cvx-tilt{ perspective:900px; display:inline-block; }
+.cvx-tilt__in{
+  --rx:0deg; --ry:0deg; --gx:50%; --gy:50%;
+  position:relative; padding:1.5rem; border-radius:var(--cvx-radius-lg,20px);
+  background:var(--cvx-surface,#131722); border:1px solid var(--cvx-border,#242a3a);
+  transform:rotateX(var(--rx)) rotateY(var(--ry)); transform-style:preserve-3d;
+  transition:transform .15s ease-out; overflow:hidden;
+}
+.cvx-tilt__in::after{
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background:radial-gradient(circle at var(--gx) var(--gy), rgba(255,255,255,.18), transparent 55%);
+}
+.cvx-tilt:not(:hover) .cvx-tilt__in{ transition-duration:.5s; }
+@media (prefers-reduced-motion:reduce){ .cvx-tilt__in{ transform:none !important; } }

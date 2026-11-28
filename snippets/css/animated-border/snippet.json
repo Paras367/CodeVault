@@ -1,0 +1,17 @@
+{
+  "id": "CVX-CSS-003",
+  "name": "Animated Gradient Border",
+  "category": "css",
+  "slug": "animated-border",
+  "language": "CSS",
+  "framework": "Framework-independent",
+  "difficulty": "Intermediate",
+  "description": "Rotating conic-gradient border using `@property` for smooth angle animation; falls back to a static gradient in browsers without `@property`.",
+  "files": [
+    "animated-border.css"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/css/animated-border"
+}

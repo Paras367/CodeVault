@@ -1,0 +1,17 @@
+{
+  "id": "CVX-OTHER-002",
+  "name": "Service Worker: Offline Cache (stale-while-revalidate)",
+  "category": "other",
+  "slug": "service-worker-cache",
+  "language": "JavaScript",
+  "framework": "Service Worker",
+  "difficulty": "Advanced",
+  "description": "Precaches an app shell and serves other GET requests stale-while-revalidate with versioned cache cleanup.",
+  "files": [
+    "service-worker-cache.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/other/service-worker-cache"
+}

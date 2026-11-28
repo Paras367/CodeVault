@@ -1,0 +1,17 @@
+{
+  "id": "CVX-CSS-002",
+  "name": "Glass Panel (Glassmorphism)",
+  "category": "css",
+  "slug": "glass-panel",
+  "language": "CSS",
+  "framework": "Framework-independent",
+  "difficulty": "Beginner",
+  "description": "Frosted-glass surface with backdrop blur, graceful fallback when `backdrop-filter` is unsupported, and tunable variables.",
+  "files": [
+    "glass-panel.css"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/css/glass-panel"
+}

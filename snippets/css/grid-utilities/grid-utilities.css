@@ -1,0 +1,9 @@
+/* CVX-CSS-012 layout primitives */
+.cvx-container{ width:min(100% - 2rem, var(--cvx-max,1120px)); margin-inline:auto; }
+.cvx-grid{ display:grid; gap:var(--cvx-gap,1rem); grid-template-columns:repeat(auto-fit,minmax(min(var(--cvx-min,260px),100%),1fr)); }
+.cvx-stack{ display:flex; flex-direction:column; gap:var(--cvx-gap,1rem); }
+.cvx-cluster{ display:flex; flex-wrap:wrap; gap:var(--cvx-gap,.75rem); align-items:center; }
+.cvx-center{ display:grid; place-items:center; min-height:100dvh; }
+.cvx-holy{ display:grid; min-height:100dvh; grid-template:"h h h" auto "n m a" 1fr "f f f" auto / 220px 1fr 220px; }
+.cvx-holy>header{grid-area:h}.cvx-holy>nav{grid-area:n}.cvx-holy>main{grid-area:m}.cvx-holy>aside{grid-area:a}.cvx-holy>footer{grid-area:f}
+@media (max-width:760px){ .cvx-holy{ grid-template:"h" "n" "m" "a" "f" / 1fr; } }

@@ -1,0 +1,17 @@
+{
+  "id": "CVX-GIT-003",
+  "name": "Git Safe Sync Script",
+  "category": "bash",
+  "slug": "git-safe-sync",
+  "language": "Bash",
+  "framework": "Bash 4+ / Git",
+  "difficulty": "Beginner",
+  "description": "Fetches, shows incoming commits, and fast-forwards only. Refuses to run with uncommitted changes. Never force-pushes.",
+  "files": [
+    "git-safe-sync.sh"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/bash/git-safe-sync"
+}

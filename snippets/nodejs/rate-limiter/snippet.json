@@ -1,0 +1,17 @@
+{
+  "id": "CVX-NODE-005",
+  "name": "In-memory Rate Limiter Middleware",
+  "category": "nodejs",
+  "slug": "rate-limiter",
+  "language": "JavaScript",
+  "framework": "Express/Connect (ESM)",
+  "difficulty": "Intermediate",
+  "description": "Sliding-window limiter with per-key buckets, standard `RateLimit-*` headers and automatic cleanup. Pluggable key function.",
+  "files": [
+    "rate-limiter.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/nodejs/rate-limiter"
+}

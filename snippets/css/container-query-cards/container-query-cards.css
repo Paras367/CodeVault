@@ -1,0 +1,12 @@
+/* CVX-CSS-010 container queries */
+.cvx-cq{ container-type:inline-size; container-name:cvx-card; }
+.cvx-cq-card{ display:grid; gap:1rem; background:var(--cvx-surface,#131722); border:1px solid var(--cvx-border,#242a3a); border-radius:var(--cvx-radius-md,12px); overflow:hidden; }
+.cvx-cq-card__media{ width:100%; aspect-ratio:16/9; object-fit:cover; display:block; background:#222; }
+.cvx-cq-card__body{ padding:1rem; }
+@container cvx-card (min-width: 520px){
+  .cvx-cq-card{ grid-template-columns:200px 1fr; align-items:stretch; }
+  .cvx-cq-card__media{ height:100%; aspect-ratio:auto; }
+}
+@container cvx-card (min-width: 800px){
+  .cvx-cq-card{ grid-template-columns:320px 1fr; }
+}

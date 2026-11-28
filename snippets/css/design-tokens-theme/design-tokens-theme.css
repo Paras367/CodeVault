@@ -1,0 +1,24 @@
+/* CyberVex CodeVault | CVX-CSS-001 | design tokens + theme */
+:root{
+  --cvx-font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --cvx-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --cvx-radius-sm:6px; --cvx-radius-md:12px; --cvx-radius-lg:20px;
+  --cvx-space-1:.25rem; --cvx-space-2:.5rem; --cvx-space-3:1rem; --cvx-space-4:1.5rem; --cvx-space-5:2.5rem;
+  --cvx-ease: cubic-bezier(.2,.8,.2,1);
+  /* light defaults */
+  --cvx-bg:#f7f7fb; --cvx-surface:#ffffff; --cvx-text:#14141c; --cvx-muted:#5d5d70;
+  --cvx-border:#e1e1ec; --cvx-accent:#4f46e5; --cvx-accent-text:#ffffff;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --cvx-bg:#0b0d14; --cvx-surface:#131722; --cvx-text:#e8ebf5; --cvx-muted:#8b92a8;
+    --cvx-border:#242a3a; --cvx-accent:#7c8cff; --cvx-accent-text:#0b0d14;
+  }
+}
+:root[data-theme="dark"]{
+  --cvx-bg:#0b0d14; --cvx-surface:#131722; --cvx-text:#e8ebf5; --cvx-muted:#8b92a8;
+  --cvx-border:#242a3a; --cvx-accent:#7c8cff; --cvx-accent-text:#0b0d14;
+}
+:root[data-accent="kesari"]{ --cvx-accent:#ff9933; --cvx-accent-text:#1a0f00; }
+:root[data-accent="cyber"]{ --cvx-accent:#00e5ff; --cvx-accent-text:#001014; }
+body{ background:var(--cvx-bg); color:var(--cvx-text); font-family:var(--cvx-font-sans); }

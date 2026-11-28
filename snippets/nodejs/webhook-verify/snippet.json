@@ -1,0 +1,17 @@
+{
+  "id": "CVX-NODE-006",
+  "name": "Webhook HMAC Signature Verification",
+  "category": "nodejs",
+  "slug": "webhook-verify",
+  "language": "JavaScript",
+  "framework": "Node.js 18+ (ESM)",
+  "difficulty": "Intermediate",
+  "description": "Constant-time HMAC-SHA256 verification with timestamp tolerance to reduce replay attacks. Works with the raw request body.",
+  "files": [
+    "webhook-verify.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/nodejs/webhook-verify"
+}
