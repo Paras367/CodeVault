@@ -1,0 +1,19 @@
+{
+  "id": "CVX-REACT-002",
+  "name": "useLocalStorage (SSR-safe, cross-tab)",
+  "category": "react",
+  "slug": "use-local-storage",
+  "language": "TypeScript",
+  "framework": "React 18/19",
+  "difficulty": "Intermediate",
+  "description": "Persistent state backed by localStorage using `useSyncExternalStore` - hydration-safe and synced across tabs.",
+  "files": [
+    "use-local-storage.ts"
+  ],
+  "dependencies": [
+    "react@^18.2 || ^19 - https://react.dev - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/react/use-local-storage"
+}

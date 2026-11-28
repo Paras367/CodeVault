@@ -1,0 +1,19 @@
+{
+  "id": "CVX-REACT-008",
+  "name": "Accessible Modal (native <dialog>)",
+  "category": "react",
+  "slug": "accessible-modal",
+  "language": "TypeScript",
+  "framework": "React 18/19",
+  "difficulty": "Intermediate",
+  "description": "Modal built on the native `<dialog>` element: focus trap, Escape to close and backdrop click handled by the browser.",
+  "files": [
+    "accessible-modal.tsx"
+  ],
+  "dependencies": [
+    "react@^18.2 || ^19 - https://react.dev - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/react/accessible-modal"
+}

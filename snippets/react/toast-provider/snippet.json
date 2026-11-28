@@ -1,0 +1,19 @@
+{
+  "id": "CVX-REACT-007",
+  "name": "Toast Provider + useToast",
+  "category": "react",
+  "slug": "toast-provider",
+  "language": "TypeScript",
+  "framework": "React 18/19",
+  "difficulty": "Intermediate",
+  "description": "Context-based toast system with auto-dismiss, ARIA live region and no external dependencies.",
+  "files": [
+    "toast-provider.tsx"
+  ],
+  "dependencies": [
+    "react@^18.2 || ^19 - https://react.dev - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/react/toast-provider"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "CVX-SVELTE-001",
+  "name": "click-outside Action",
+  "category": "svelte",
+  "slug": "click-outside",
+  "language": "TypeScript",
+  "framework": "Svelte 4/5",
+  "difficulty": "Beginner",
+  "description": "Svelte action that calls a callback when a click or touch happens outside an element (menus, dropdowns).",
+  "files": [
+    "click-outside.ts"
+  ],
+  "dependencies": [
+    "svelte@^5 - https://svelte.dev - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/svelte/click-outside"
+}

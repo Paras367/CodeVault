@@ -1,0 +1,19 @@
+{
+  "id": "CVX-REACT-005",
+  "name": "useFetch (abort, loading, error)",
+  "category": "react",
+  "slug": "use-fetch",
+  "language": "TypeScript",
+  "framework": "React 18/19",
+  "difficulty": "Intermediate",
+  "description": "Minimal data-fetching hook with AbortController, race-condition safety and manual `refetch`. For production caching use TanStack Query.",
+  "files": [
+    "use-fetch.ts"
+  ],
+  "dependencies": [
+    "react@^18.2 || ^19 - https://react.dev - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/react/use-fetch"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "CVX-DB-003",
+  "name": "Prisma Client Singleton (Next.js dev-safe)",
+  "category": "database",
+  "slug": "prisma-singleton",
+  "language": "TypeScript",
+  "framework": "Prisma 5/6 + Next.js",
+  "difficulty": "Beginner",
+  "description": "Prevents 'too many connections' from hot-reload by caching `PrismaClient` on `globalThis` in development.",
+  "files": [
+    "prisma-singleton.ts"
+  ],
+  "dependencies": [
+    "@prisma/client + prisma@^5 - https://www.prisma.io - Apache-2.0"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/database/prisma-singleton"
+}

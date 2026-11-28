@@ -1,0 +1,19 @@
+{
+  "id": "CVX-SVELTE-002",
+  "name": "Persistent Store (localStorage)",
+  "category": "svelte",
+  "slug": "persistent-store",
+  "language": "TypeScript",
+  "framework": "Svelte 4/5 (stores)",
+  "difficulty": "Beginner",
+  "description": "Writable store synced to localStorage, safe on the server (SvelteKit SSR) and across tabs.",
+  "files": [
+    "persistent-store.ts"
+  ],
+  "dependencies": [
+    "svelte@^5 - https://svelte.dev - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/svelte/persistent-store"
+}

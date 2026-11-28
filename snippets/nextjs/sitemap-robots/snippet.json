@@ -1,0 +1,20 @@
+{
+  "id": "CVX-NEXT-002",
+  "name": "sitemap.ts + robots.ts",
+  "category": "nextjs",
+  "slug": "sitemap-robots",
+  "language": "TypeScript",
+  "framework": "Next.js 14/15 App Router",
+  "difficulty": "Beginner",
+  "description": "Drop-in `app/sitemap.ts` and `app/robots.ts` using Next's file conventions.",
+  "files": [
+    "sitemap.ts",
+    "robots.ts"
+  ],
+  "dependencies": [
+    "next@^14 || ^15 (App Router) - https://nextjs.org - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/nextjs/sitemap-robots"
+}

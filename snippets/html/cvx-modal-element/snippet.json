@@ -1,0 +1,17 @@
+{
+  "id": "CVX-HTML-001",
+  "name": "<cvx-modal> Web Component",
+  "category": "html",
+  "slug": "cvx-modal-element",
+  "language": "JavaScript",
+  "framework": "Web Components (Shadow DOM)",
+  "difficulty": "Intermediate",
+  "description": "Framework-free custom element wrapping native `<dialog>`: `open`/`close()` API, `cvx-close` event, slotted content, ARIA labelling.",
+  "files": [
+    "cvx-modal-element.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/html/cvx-modal-element"
+}

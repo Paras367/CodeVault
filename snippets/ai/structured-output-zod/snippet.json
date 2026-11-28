@@ -1,0 +1,19 @@
+{
+  "id": "CVX-AI-003",
+  "name": "Structured Output with Zod + Auto-repair",
+  "category": "ai",
+  "slug": "structured-output-zod",
+  "language": "TypeScript",
+  "framework": "Node.js 18+ + Zod (provider-agnostic)",
+  "difficulty": "Advanced",
+  "description": "Ask any LLM for JSON, extract it from fenced/prose output, validate with Zod, and retry once with the validation error fed back.",
+  "files": [
+    "structured-output-zod.ts"
+  ],
+  "dependencies": [
+    "zod@^3.23 - https://zod.dev - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/ai/structured-output-zod"
+}

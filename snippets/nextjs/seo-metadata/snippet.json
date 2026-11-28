@@ -1,0 +1,19 @@
+{
+  "id": "CVX-NEXT-001",
+  "name": "SEO Metadata Generator",
+  "category": "nextjs",
+  "slug": "seo-metadata",
+  "language": "TypeScript",
+  "framework": "Next.js 14/15 App Router",
+  "difficulty": "Beginner",
+  "description": "`buildMetadata()` helper producing title template, canonical, Open Graph and Twitter tags for `generateMetadata`.",
+  "files": [
+    "seo-metadata.ts"
+  ],
+  "dependencies": [
+    "next@^14 || ^15 (App Router) - https://nextjs.org - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/nextjs/seo-metadata"
+}

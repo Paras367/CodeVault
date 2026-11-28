@@ -1,0 +1,19 @@
+{
+  "id": "CVX-DB-001",
+  "name": "SQLite Helper (better-sqlite3)",
+  "category": "database",
+  "slug": "sqlite-helper",
+  "language": "JavaScript",
+  "framework": "Node.js (ESM)",
+  "difficulty": "Beginner",
+  "description": "Opens SQLite with WAL, foreign keys on, runs migrations by `user_version`, and offers a transaction helper.",
+  "files": [
+    "sqlite-helper.js"
+  ],
+  "dependencies": [
+    "better-sqlite3 - https://github.com/WiseLibs/better-sqlite3 - MIT (native build; needs prebuilt binary or build tools)"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/database/sqlite-helper"
+}

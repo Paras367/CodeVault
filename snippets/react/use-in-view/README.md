@@ -1,0 +1,43 @@
+# useInView (IntersectionObserver)
+
+| Field | Value |
+|---|---|
+| **ID** | `CVX-REACT-004` |
+| **Category** | react |
+| **Language** | TypeScript |
+| **Framework / platform** | React 18/19 |
+| **Difficulty** | Beginner |
+| **Version** | 1.0.0 |
+
+## Description
+Know when an element is visible; supports `once` for reveal-on-scroll and lazy-loading.
+
+## File list
+- `use-in-view.ts`
+
+## Dependencies
+- react@^18.2 || ^19 - https://react.dev - MIT
+
+## Installation
+Copy the file(s) above into your project (copy/paste works - each file is self-contained). CDN availability below.
+
+## Usage
+```tsx
+const [ref, inView] = useInView<HTMLDivElement>({ once: true });
+return <div ref={ref} className={inView ? 'show' : ''}/>;
+```
+
+## Configuration & customization
+See the top-of-file comments / CSS variables.
+
+## Compatibility
+Evergreen browsers / Node 20+ / Python 3.10+ as applicable.
+
+## Limitations
+None known beyond the notes in the source.
+
+## CDN availability
+No. Needs local install or a bundler (see Installation).
+
+## Copy / paste
+Every file in this folder is complete and can be pasted as-is. License: MIT (original code).

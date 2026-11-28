@@ -1,0 +1,19 @@
+{
+  "id": "CVX-NEXT-004",
+  "name": "Security Headers Middleware",
+  "category": "nextjs",
+  "slug": "security-middleware",
+  "language": "TypeScript",
+  "framework": "Next.js 14/15 App Router",
+  "difficulty": "Intermediate",
+  "description": "`middleware.ts` that sets CSP (nonce-based), HSTS, X-Content-Type-Options, Referrer-Policy and Permissions-Policy.",
+  "files": [
+    "security-middleware.ts"
+  ],
+  "dependencies": [
+    "next@^14 || ^15 (App Router) - https://nextjs.org - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/nextjs/security-middleware"
+}

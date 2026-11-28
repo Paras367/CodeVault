@@ -1,0 +1,17 @@
+{
+  "id": "CVX-HTML-003",
+  "name": "Semantic Landing Page Template",
+  "category": "html",
+  "slug": "landing-page-template",
+  "language": "HTML + CSS",
+  "framework": "Standalone",
+  "difficulty": "Beginner",
+  "description": "Accessible, responsive single-file landing page: skip link, header, hero, features, pricing, FAQ (`<details>`), footer. Uses system fonts and no external requests.",
+  "files": [
+    "index.html"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/html/landing-page-template"
+}

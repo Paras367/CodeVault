@@ -1,0 +1,19 @@
+{
+  "id": "CVX-REACT-004",
+  "name": "useInView (IntersectionObserver)",
+  "category": "react",
+  "slug": "use-in-view",
+  "language": "TypeScript",
+  "framework": "React 18/19",
+  "difficulty": "Beginner",
+  "description": "Know when an element is visible; supports `once` for reveal-on-scroll and lazy-loading.",
+  "files": [
+    "use-in-view.ts"
+  ],
+  "dependencies": [
+    "react@^18.2 || ^19 - https://react.dev - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/react/use-in-view"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "CVX-AI-002",
+  "name": "Server-Sent-Events Stream Reader",
+  "category": "ai",
+  "slug": "sse-stream-reader",
+  "language": "JavaScript",
+  "framework": "ES module (browser + Node 18+)",
+  "difficulty": "Advanced",
+  "description": "Parses `text/event-stream` responses from `fetch` (POST) into an async iterator of `{event, data}`; handles chunk boundaries and abort.",
+  "files": [
+    "sse-stream-reader.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/ai/sse-stream-reader"
+}

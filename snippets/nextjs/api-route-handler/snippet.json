@@ -1,0 +1,20 @@
+{
+  "id": "CVX-NEXT-003",
+  "name": "Route Handler Wrapper (validation + errors)",
+  "category": "nextjs",
+  "slug": "api-route-handler",
+  "language": "TypeScript",
+  "framework": "Next.js 14/15 App Router",
+  "difficulty": "Intermediate",
+  "description": "`handler()` wrapper for `route.ts`: Zod body validation, consistent JSON errors, and no stack leaks.",
+  "files": [
+    "api-route-handler.ts"
+  ],
+  "dependencies": [
+    "next@^14 || ^15 (App Router) - https://nextjs.org - MIT",
+    "zod@^3.23 - https://zod.dev - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/nextjs/api-route-handler"
+}

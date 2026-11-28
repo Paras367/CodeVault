@@ -1,0 +1,17 @@
+{
+  "id": "CVX-AI-004",
+  "name": "Conversation History Manager (token budget)",
+  "category": "ai",
+  "slug": "conversation-history",
+  "language": "TypeScript",
+  "framework": "Framework-independent",
+  "difficulty": "Intermediate",
+  "description": "Keeps a chat transcript within an approximate token budget by dropping oldest turns (system prompt preserved). Pluggable token estimator.",
+  "files": [
+    "conversation-history.ts"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/ai/conversation-history"
+}

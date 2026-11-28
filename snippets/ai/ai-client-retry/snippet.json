@@ -1,0 +1,19 @@
+{
+  "id": "CVX-AI-001",
+  "name": "AI API Client (Anthropic Messages, retry + usage)",
+  "category": "ai",
+  "slug": "ai-client-retry",
+  "language": "JavaScript",
+  "framework": "Node.js 18+ (ESM), provider: Anthropic",
+  "difficulty": "Intermediate",
+  "description": "Small client for the Anthropic Messages API using `fetch`: reads key and model from env, retries 429/5xx with `retry-after`, tracks token usage.",
+  "files": [
+    "ai-client-retry.js"
+  ],
+  "dependencies": [
+    "Anthropic API account - https://docs.anthropic.com (no SDK required)"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/ai/ai-client-retry"
+}

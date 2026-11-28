@@ -1,0 +1,17 @@
+{
+  "id": "CVX-DB-004",
+  "name": "Generic Repository Pattern (in-memory + interface)",
+  "category": "database",
+  "slug": "repository-pattern-ts",
+  "language": "TypeScript",
+  "framework": "Framework-independent",
+  "difficulty": "Intermediate",
+  "description": "A `Repository<T>` interface with an in-memory implementation for tests, so business logic is not tied to a specific database.",
+  "files": [
+    "repository-pattern.ts"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/database/repository-pattern-ts"
+}

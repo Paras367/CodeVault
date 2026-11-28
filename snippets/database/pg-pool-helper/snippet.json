@@ -1,0 +1,19 @@
+{
+  "id": "CVX-DB-002",
+  "name": "PostgreSQL Pool + Transaction Helper",
+  "category": "database",
+  "slug": "pg-pool-helper",
+  "language": "JavaScript",
+  "framework": "Node.js + node-postgres (ESM)",
+  "difficulty": "Intermediate",
+  "description": "Singleton pool, parameterised `query`, and `withTransaction` that rolls back on error and always releases the client.",
+  "files": [
+    "pg-pool-helper.js"
+  ],
+  "dependencies": [
+    "pg@^8 - https://node-postgres.com - MIT (`npm i pg`)"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/database/pg-pool-helper"
+}

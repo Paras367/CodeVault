@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Product | Tagline</title>
+<meta name="description" content="One-line description for search engines.">
+<style>
+:root{--bg:#0b0d14;--surface:#131722;--text:#e8ebf5;--muted:#8b92a8;--accent:#ff9933;--border:#242a3a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.65 system-ui,sans-serif}
+a{color:var(--accent)}.wrap{width:min(100% - 2rem,1040px);margin-inline:auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;color:#000;padding:.5rem;z-index:9}
+header{display:flex;justify-content:space-between;align-items:center;padding:1rem 0}
+nav a{margin-left:1rem;text-decoration:none}
+.hero{padding:5rem 0 3rem;text-align:center}.hero h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.05;margin:0 0 1rem}
+.btn{display:inline-block;background:var(--accent);color:#1a0f00;padding:.8rem 1.4rem;border-radius:10px;font-weight:700;text-decoration:none}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem}
+section{padding:2.5rem 0}h2{font-size:1.6rem}
+details{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:.8rem 1rem;margin:.5rem 0}
+summary{cursor:pointer;font-weight:600}footer{border-top:1px solid var(--border);padding:2rem 0;color:var(--muted);text-align:center}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap"><header><strong>YourBrand</strong><nav aria-label="Primary"><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav></header></div>
+<main id="main" class="wrap">
+  <section class="hero"><h1>Build once. Ship everywhere.</h1><p>A short, clear promise for your visitors.</p><a class="btn" href="#pricing">Get started</a></section>
+  <section id="features"><h2>Features</h2><div class="grid">
+    <article class="card"><h3>Fast</h3><p>Describe the benefit in one sentence.</p></article>
+    <article class="card"><h3>Secure</h3><p>Describe the benefit in one sentence.</p></article>
+    <article class="card"><h3>Simple</h3><p>Describe the benefit in one sentence.</p></article></div></section>
+  <section id="pricing"><h2>Pricing</h2><div class="grid">
+    <article class="card"><h3>Starter</h3><p><strong>Free</strong></p><a class="btn" href="#">Choose</a></article>
+    <article class="card"><h3>Pro</h3><p><strong>&#8377;499/mo</strong></p><a class="btn" href="#">Choose</a></article></div></section>
+  <section id="faq"><h2>FAQ</h2>
+    <details><summary>How does it work?</summary><p>Answer here.</p></details>
+    <details><summary>Can I cancel anytime?</summary><p>Answer here.</p></details></section>
+</main>
+<footer><div class="wrap">&copy; <span id="y"></span> YourBrand. Made with chai in India.</div></footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>

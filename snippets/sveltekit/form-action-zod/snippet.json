@@ -1,0 +1,21 @@
+{
+  "id": "CVX-SVELTE-003",
+  "name": "SvelteKit Form Action with Zod",
+  "category": "sveltekit",
+  "slug": "form-action-zod",
+  "language": "TypeScript",
+  "framework": "SvelteKit 2",
+  "difficulty": "Intermediate",
+  "description": "`+page.server.ts` default action validating FormData with Zod and returning field errors via `fail()`; includes the `+page.svelte` using `use:enhance`.",
+  "files": [
+    "+page.server.ts",
+    "+page.svelte"
+  ],
+  "dependencies": [
+    "@sveltejs/kit@^2 - https://svelte.dev/docs/kit - MIT",
+    "zod@^3.23 - https://zod.dev - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/sveltekit/form-action-zod"
+}

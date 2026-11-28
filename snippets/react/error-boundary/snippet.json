@@ -1,0 +1,19 @@
+{
+  "id": "CVX-REACT-006",
+  "name": "Error Boundary with Reset",
+  "category": "react",
+  "slug": "error-boundary",
+  "language": "TypeScript",
+  "framework": "React 18/19",
+  "difficulty": "Beginner",
+  "description": "Class-based boundary with fallback render prop, `onError` reporting and `resetKeys` for automatic recovery.",
+  "files": [
+    "error-boundary.tsx"
+  ],
+  "dependencies": [
+    "react@^18.2 || ^19 - https://react.dev - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/react/error-boundary"
+}

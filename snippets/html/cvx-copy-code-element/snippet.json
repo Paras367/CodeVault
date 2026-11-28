@@ -1,0 +1,17 @@
+{
+  "id": "CVX-HTML-002",
+  "name": "<cvx-code> Code Block with Copy",
+  "category": "html",
+  "slug": "cvx-copy-code-element",
+  "language": "JavaScript",
+  "framework": "Web Components",
+  "difficulty": "Beginner",
+  "description": "Code panel custom element with language label and copy button. Content is set via `textContent` (no HTML injection).",
+  "files": [
+    "cvx-copy-code-element.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/html/cvx-copy-code-element"
+}
