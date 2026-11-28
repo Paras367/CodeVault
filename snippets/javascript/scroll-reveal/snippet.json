@@ -1,0 +1,18 @@
+{
+  "id": "CVX-JS-002",
+  "name": "Scroll Reveal Engine",
+  "category": "javascript",
+  "slug": "scroll-reveal",
+  "language": "JavaScript + CSS",
+  "framework": "Framework-independent",
+  "difficulty": "Intermediate",
+  "description": "IntersectionObserver-based reveal-on-scroll with stagger, directions, once/repeat modes and automatic reduced-motion bypass.",
+  "files": [
+    "scroll-reveal.css",
+    "scroll-reveal.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/javascript/scroll-reveal"
+}

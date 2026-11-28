@@ -1,0 +1,17 @@
+{
+  "id": "CVX-ANIM-002",
+  "name": "Typewriter Text Effect",
+  "category": "animation",
+  "slug": "typewriter",
+  "language": "JavaScript",
+  "framework": "ES module",
+  "difficulty": "Beginner",
+  "description": "Types and deletes a list of phrases with configurable speed and loop. Uses `textContent`, announces nothing noisy to screen readers (static fallback text in `aria-label`).",
+  "files": [
+    "typewriter.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/animation/typewriter"
+}

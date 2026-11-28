@@ -1,0 +1,6 @@
+/* CVX-ANIM-004 */
+.cvx-progress{ position:fixed; inset:0 0 auto 0; height:3px; background:var(--cvx-accent,#ff9933); transform-origin:0 50%; transform:scaleX(var(--cvx-p,0)); z-index:9999; }
+@supports (animation-timeline: scroll()){
+  .cvx-progress{ transform:scaleX(0); animation:cvx-grow linear both; animation-timeline:scroll(root); }
+  @keyframes cvx-grow{ to{ transform:scaleX(1); } }
+}

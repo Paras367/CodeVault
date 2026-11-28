@@ -1,0 +1,17 @@
+{
+  "id": "CVX-JS-006",
+  "name": "Safe Storage with TTL & Namespacing",
+  "category": "javascript",
+  "slug": "storage-store",
+  "language": "JavaScript",
+  "framework": "ES module",
+  "difficulty": "Beginner",
+  "description": "`localStorage`/`sessionStorage` wrapper that never throws (private mode, quota), JSON-serialises, namespaces keys and supports expiry.",
+  "files": [
+    "storage-store.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/javascript/storage-store"
+}

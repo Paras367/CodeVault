@@ -1,0 +1,9 @@
+/* CVX-JS-002 */
+[data-cvx-reveal]{ opacity:0; transition:opacity .7s var(--cvx-ease,ease), transform .7s var(--cvx-ease,ease); transition-delay:var(--cvx-d,0ms); }
+[data-cvx-reveal="up"]{ transform:translateY(28px); }
+[data-cvx-reveal="down"]{ transform:translateY(-28px); }
+[data-cvx-reveal="left"]{ transform:translateX(-32px); }
+[data-cvx-reveal="right"]{ transform:translateX(32px); }
+[data-cvx-reveal="zoom"]{ transform:scale(.92); }
+[data-cvx-reveal].is-visible{ opacity:1; transform:none; }
+@media (prefers-reduced-motion:reduce){ [data-cvx-reveal]{ opacity:1; transform:none; transition:none; } }

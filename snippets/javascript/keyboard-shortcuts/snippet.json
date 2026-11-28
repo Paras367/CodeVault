@@ -1,0 +1,17 @@
+{
+  "id": "CVX-JS-004",
+  "name": "Keyboard Shortcut Manager",
+  "category": "javascript",
+  "slug": "keyboard-shortcuts",
+  "language": "JavaScript",
+  "framework": "ES module",
+  "difficulty": "Intermediate",
+  "description": "Register shortcuts like `mod+k` (Cmd on Mac, Ctrl elsewhere) and `g i` key sequences. Ignores typing in inputs unless allowed.",
+  "files": [
+    "keyboard-shortcuts.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/javascript/keyboard-shortcuts"
+}

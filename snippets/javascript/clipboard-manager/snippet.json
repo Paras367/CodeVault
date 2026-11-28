@@ -1,0 +1,17 @@
+{
+  "id": "CVX-JS-003",
+  "name": "Clipboard Manager",
+  "category": "javascript",
+  "slug": "clipboard-manager",
+  "language": "JavaScript",
+  "framework": "ES module",
+  "difficulty": "Beginner",
+  "description": "Copy/paste helpers with async Clipboard API and an `execCommand` fallback for insecure contexts or older browsers; includes a one-line `data-cvx-copy` binder.",
+  "files": [
+    "clipboard-manager.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/javascript/clipboard-manager"
+}

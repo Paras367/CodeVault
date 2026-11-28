@@ -1,0 +1,17 @@
+{
+  "id": "CVX-JS-001",
+  "name": "Debounce & Throttle (with cancel/flush)",
+  "category": "javascript",
+  "slug": "debounce-throttle",
+  "language": "JavaScript",
+  "framework": "ES module",
+  "difficulty": "Beginner",
+  "description": "Debounce (leading/trailing) and throttle utilities that expose `cancel()` and `flush()` for clean disposal.",
+  "files": [
+    "debounce-throttle.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/javascript/debounce-throttle"
+}

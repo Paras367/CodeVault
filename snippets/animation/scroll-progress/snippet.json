@@ -1,0 +1,18 @@
+{
+  "id": "CVX-ANIM-004",
+  "name": "Scroll Progress Bar (CSS scroll-timeline + JS fallback)",
+  "category": "animation",
+  "slug": "scroll-progress",
+  "language": "CSS + JavaScript",
+  "framework": "Framework-independent",
+  "difficulty": "Beginner",
+  "description": "Reading-progress bar using CSS `animation-timeline: scroll()` where supported, with a tiny rAF-throttled JS fallback.",
+  "files": [
+    "scroll-progress.css",
+    "scroll-progress.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/animation/scroll-progress"
+}

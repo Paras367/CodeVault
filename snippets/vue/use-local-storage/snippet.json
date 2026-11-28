@@ -1,0 +1,19 @@
+{
+  "id": "CVX-VUE-001",
+  "name": "useLocalStorage Composable",
+  "category": "vue",
+  "slug": "use-local-storage",
+  "language": "TypeScript",
+  "framework": "Vue 3 / Nuxt 3",
+  "difficulty": "Beginner",
+  "description": "Reactive ref persisted to localStorage with deep watching and cross-tab sync.",
+  "files": [
+    "use-local-storage.ts"
+  ],
+  "dependencies": [
+    "vue@^3.4 - https://vuejs.org - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/vue/use-local-storage"
+}

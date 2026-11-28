@@ -1,0 +1,17 @@
+{
+  "id": "CVX-JS-008",
+  "name": "DOM Utilities ($, $$, h, delegate)",
+  "category": "javascript",
+  "slug": "dom-utils",
+  "language": "JavaScript",
+  "framework": "ES module",
+  "difficulty": "Beginner",
+  "description": "Query shortcuts, hyperscript-style element builder `h()`, safe event delegation and `onReady`. Builds text via `textContent` to avoid XSS.",
+  "files": [
+    "dom-utils.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/javascript/dom-utils"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "CVX-JS-012",
+  "name": "Async Utilities: Pool, Retry, Timeout, Sleep",
+  "category": "javascript",
+  "slug": "promise-pool",
+  "language": "JavaScript",
+  "framework": "ES module (browser + Node)",
+  "difficulty": "Intermediate",
+  "description": "Run N async tasks with a concurrency cap, retry with backoff, timeout wrapper, and abortable sleep.",
+  "files": [
+    "promise-pool.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/javascript/promise-pool"
+}

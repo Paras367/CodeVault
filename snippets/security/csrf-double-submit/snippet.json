@@ -1,0 +1,19 @@
+{
+  "id": "CVX-SEC-004",
+  "name": "CSRF Token (signed double-submit)",
+  "category": "security",
+  "slug": "csrf-double-submit",
+  "language": "JavaScript",
+  "framework": "Express (ESM)",
+  "difficulty": "Advanced",
+  "description": "HMAC-signed double-submit cookie CSRF protection for cookie-authenticated Express apps.",
+  "files": [
+    "csrf-double-submit.js"
+  ],
+  "dependencies": [
+    "cookie-parser - https://github.com/expressjs/cookie-parser - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/security/csrf-double-submit"
+}

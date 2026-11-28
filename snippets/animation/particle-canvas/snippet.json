@@ -1,0 +1,17 @@
+{
+  "id": "CVX-ANIM-001",
+  "name": "Interactive Particle Network (Canvas)",
+  "category": "animation",
+  "slug": "particle-canvas",
+  "language": "JavaScript",
+  "framework": "Canvas 2D",
+  "difficulty": "Intermediate",
+  "description": "Particles connected by lines when close, repelled by the pointer. HiDPI-aware, pauses off-screen/hidden tab, respects reduced motion.",
+  "files": [
+    "particle-canvas.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/animation/particle-canvas"
+}

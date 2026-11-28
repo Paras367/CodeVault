@@ -1,0 +1,21 @@
+{
+  "id": "CVX-TEST-001",
+  "name": "Vitest Config + Example Tests",
+  "category": "testing",
+  "slug": "vitest-setup",
+  "language": "TypeScript",
+  "framework": "Vitest",
+  "difficulty": "Beginner",
+  "description": "`vitest.config.ts` with coverage thresholds, jsdom option, plus an example test with fake timers for debounce.",
+  "files": [
+    "vitest.config.ts",
+    "debounce.test.ts"
+  ],
+  "dependencies": [
+    "vitest - https://vitest.dev - MIT",
+    "@vitest/coverage-v8 - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/testing/vitest-setup"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "CVX-SEC-001",
+  "name": "Password Hashing (Argon2id via argon2)",
+  "category": "security",
+  "slug": "password-hashing",
+  "language": "JavaScript",
+  "framework": "Node.js (ESM)",
+  "difficulty": "Intermediate",
+  "description": "`hashPassword` / `verifyPassword` using the maintained `argon2` package with OWASP-aligned parameters and rehash detection.",
+  "files": [
+    "password-hashing.js"
+  ],
+  "dependencies": [
+    "argon2@^0.40 - https://github.com/ranisalt/node-argon2 - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/security/password-hashing"
+}

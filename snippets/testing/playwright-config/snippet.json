@@ -1,0 +1,20 @@
+{
+  "id": "CVX-TEST-003",
+  "name": "Playwright Config + E2E Example",
+  "category": "testing",
+  "slug": "playwright-config",
+  "language": "TypeScript",
+  "framework": "Playwright",
+  "difficulty": "Intermediate",
+  "description": "`playwright.config.ts` with web server auto-start, traces on retry, mobile + desktop projects, and a resilient example test using role locators.",
+  "files": [
+    "playwright.config.ts",
+    "home.spec.ts"
+  ],
+  "dependencies": [
+    "@playwright/test - https://playwright.dev - Apache-2.0"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/testing/playwright-config"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "CVX-TEST-002",
+  "name": "Pytest Fixtures & Parametrize Patterns",
+  "category": "testing",
+  "slug": "pytest-fixtures",
+  "language": "Python",
+  "framework": "pytest",
+  "difficulty": "Beginner",
+  "description": "`conftest.py` with tmp-dir fixtures, env monkeypatching and an example parametrized test for a slugify function.",
+  "files": [
+    "conftest.py",
+    "test_example.py"
+  ],
+  "dependencies": [
+    "pytest - https://pytest.org - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/testing/pytest-fixtures"
+}

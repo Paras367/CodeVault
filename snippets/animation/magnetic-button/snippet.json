@@ -1,0 +1,17 @@
+{
+  "id": "CVX-ANIM-003",
+  "name": "Magnetic Hover Effect",
+  "category": "animation",
+  "slug": "magnetic-button",
+  "language": "JavaScript",
+  "framework": "ES module",
+  "difficulty": "Intermediate",
+  "description": "Elements gently follow the cursor within a radius and spring back on leave. Disabled for touch and reduced motion.",
+  "files": [
+    "magnetic-button.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/animation/magnetic-button"
+}

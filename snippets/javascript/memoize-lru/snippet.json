@@ -1,0 +1,17 @@
+{
+  "id": "CVX-JS-009",
+  "name": "Memoize + LRU Cache",
+  "category": "javascript",
+  "slug": "memoize-lru",
+  "language": "JavaScript",
+  "framework": "ES module",
+  "difficulty": "Intermediate",
+  "description": "LRU cache with optional TTL and a `memoize()` wrapper (sync or async, de-duplicates in-flight promises).",
+  "files": [
+    "memoize-lru.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/javascript/memoize-lru"
+}

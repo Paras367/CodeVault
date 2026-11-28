@@ -1,0 +1,17 @@
+{
+  "id": "CVX-PS-001",
+  "name": "PowerShell: Folder Size Report",
+  "category": "powershell",
+  "slug": "folder-size-report",
+  "language": "PowerShell",
+  "framework": "PowerShell 5.1 / 7+",
+  "difficulty": "Beginner",
+  "description": "Lists the largest subfolders under a path with sizes in MB. Read-only.",
+  "files": [
+    "folder-size-report.ps1"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/powershell/folder-size-report"
+}

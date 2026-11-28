@@ -1,0 +1,18 @@
+{
+  "id": "CVX-JS-011",
+  "name": "Toast Notifications (Vanilla)",
+  "category": "javascript",
+  "slug": "toast-vanilla",
+  "language": "JavaScript + CSS",
+  "framework": "Framework-independent",
+  "difficulty": "Intermediate",
+  "description": "Accessible toast system (`role=status`/`alert`), queue limit, auto-dismiss with hover pause, 4 variants.",
+  "files": [
+    "toast-vanilla.css",
+    "toast-vanilla.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/javascript/toast-vanilla"
+}

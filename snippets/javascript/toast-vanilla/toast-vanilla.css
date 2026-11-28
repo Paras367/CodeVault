@@ -1,0 +1,7 @@
+/* CVX-JS-011 */
+.cvx-toasts{ position:fixed; right:1rem; bottom:1rem; display:flex; flex-direction:column; gap:.6rem; z-index:9999; max-width:min(92vw,360px); }
+.cvx-toast{ background:var(--cvx-surface,#131722); color:var(--cvx-text,#e8ebf5); border:1px solid var(--cvx-border,#242a3a); border-left:4px solid var(--c,#7c8cff); padding:.8rem 1rem; border-radius:10px; box-shadow:0 8px 24px rgba(0,0,0,.35); animation:cvx-toast-in .25s ease-out; font:500 .9rem/1.4 system-ui; display:flex; gap:.75rem; align-items:flex-start; }
+.cvx-toast--success{--c:#22c55e}.cvx-toast--error{--c:#ef4444}.cvx-toast--warn{--c:#f59e0b}.cvx-toast--info{--c:#7c8cff}
+.cvx-toast button{ margin-left:auto; background:none; border:0; color:inherit; cursor:pointer; font-size:1.1rem; line-height:1; }
+@keyframes cvx-toast-in{ from{opacity:0;transform:translateY(8px)} to{opacity:1;transform:none} }
+@media (prefers-reduced-motion:reduce){ .cvx-toast{ animation:none } }

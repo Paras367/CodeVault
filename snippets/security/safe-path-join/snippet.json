@@ -1,0 +1,17 @@
+{
+  "id": "CVX-SEC-002",
+  "name": "Safe Path Join (anti path traversal)",
+  "category": "security",
+  "slug": "safe-path-join",
+  "language": "JavaScript",
+  "framework": "Node.js (ESM)",
+  "difficulty": "Beginner",
+  "description": "Resolves user-supplied relative paths inside a base directory and throws if the result escapes it (including via symlinks).",
+  "files": [
+    "safe-path-join.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/security/safe-path-join"
+}

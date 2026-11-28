@@ -1,0 +1,19 @@
+{
+  "id": "CVX-VUE-002",
+  "name": "useDebouncedRef Composable",
+  "category": "vue",
+  "slug": "use-debounced-ref",
+  "language": "TypeScript",
+  "framework": "Vue 3",
+  "difficulty": "Beginner",
+  "description": "A ref whose debounced twin updates after a delay. Great for search boxes.",
+  "files": [
+    "use-debounced-ref.ts"
+  ],
+  "dependencies": [
+    "vue@^3.4 - https://vuejs.org - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/vue/use-debounced-ref"
+}

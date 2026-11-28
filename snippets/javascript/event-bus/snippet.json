@@ -1,0 +1,17 @@
+{
+  "id": "CVX-JS-007",
+  "name": "Typed-ish Event Bus (pub/sub)",
+  "category": "javascript",
+  "slug": "event-bus",
+  "language": "JavaScript",
+  "framework": "ES module",
+  "difficulty": "Beginner",
+  "description": "Tiny pub/sub with `on`, `once`, `off`, wildcard `*` listener and unsubscribe functions. Errors in one listener do not break others.",
+  "files": [
+    "event-bus.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/javascript/event-bus"
+}

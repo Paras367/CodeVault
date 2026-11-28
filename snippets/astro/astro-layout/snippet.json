@@ -1,0 +1,19 @@
+{
+  "id": "CVX-ASTRO-001",
+  "name": "Astro Base Layout with SEO",
+  "category": "astro",
+  "slug": "astro-layout",
+  "language": "Astro",
+  "framework": "Astro 4/5",
+  "difficulty": "Beginner",
+  "description": "`Layout.astro` with title/description props, canonical URL, Open Graph tags and a `<slot/>`.",
+  "files": [
+    "Layout.astro"
+  ],
+  "dependencies": [
+    "astro - https://astro.build - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/astro/astro-layout"
+}

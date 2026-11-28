@@ -1,0 +1,17 @@
+{
+  "id": "CVX-JS-010",
+  "name": "Declarative Form Validator",
+  "category": "javascript",
+  "slug": "form-validator",
+  "language": "JavaScript",
+  "framework": "ES module",
+  "difficulty": "Intermediate",
+  "description": "Rule-based form validation (required, email, minLength, pattern, match, custom) with accessible `aria-invalid` + error messages.",
+  "files": [
+    "form-validator.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/javascript/form-validator"
+}

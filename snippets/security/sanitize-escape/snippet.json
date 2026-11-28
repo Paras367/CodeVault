@@ -1,0 +1,17 @@
+{
+  "id": "CVX-SEC-003",
+  "name": "HTML Escape & URL Allow-list",
+  "category": "security",
+  "slug": "sanitize-escape",
+  "language": "JavaScript",
+  "framework": "ES module (browser + Node)",
+  "difficulty": "Beginner",
+  "description": "`escapeHtml` for text contexts and `safeUrl` that only allows http(s)/mailto - blocks `javascript:` links.",
+  "files": [
+    "sanitize-escape.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/security/sanitize-escape"
+}
