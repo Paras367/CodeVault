@@ -2,9 +2,16 @@
 version: 2
 
 updates:
-  # JavaScript / TypeScript / Node.js dependencies
+  # =========================================================
+  # NPM — Node.js, JavaScript, TypeScript & framework projects
+  # Scans root, snippets, examples and demos
+  # =========================================================
   - package-ecosystem: "npm"
-    directory: "/"
+    directories:
+      - "/"
+      - "/snippets/*"
+      - "/examples/*"
+      - "/demos/*"
     schedule:
       interval: "weekly"
       day: "monday"
@@ -18,10 +25,17 @@ updates:
           - "patch"
     commit-message:
       prefix: "deps"
+      include: "scope"
 
-  # Python dependencies
+  # =========================================================
+  # PIP — Python projects, utilities, examples and tools
+  # =========================================================
   - package-ecosystem: "pip"
-    directory: "/"
+    directories:
+      - "/"
+      - "/snippets/python"
+      - "/examples/python"
+      - "/tools"
     schedule:
       interval: "weekly"
       day: "monday"
@@ -35,8 +49,11 @@ updates:
           - "patch"
     commit-message:
       prefix: "deps"
+      include: "scope"
 
-  # GitHub Actions workflows
+  # =========================================================
+  # GITHUB ACTIONS — CI/CD workflows and actions
+  # =========================================================
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
@@ -46,16 +63,22 @@ updates:
       timezone: "Asia/Kolkata"
     open-pull-requests-limit: 5
     groups:
-      github-actions-minor-patch:
+      actions-minor-patch:
         update-types:
           - "minor"
           - "patch"
     commit-message:
       prefix: "ci"
 
-  # Docker images
+  # =========================================================
+  # DOCKER — Dockerfiles and container configurations
+  # =========================================================
   - package-ecosystem: "docker"
-    directory: "/"
+    directories:
+      - "/"
+      - "/snippets/*"
+      - "/examples/*"
+      - "/demos/*"
     schedule:
       interval: "weekly"
       day: "monday"
@@ -64,3 +87,4 @@ updates:
     open-pull-requests-limit: 5
     commit-message:
       prefix: "docker"
+      include: "scope"
