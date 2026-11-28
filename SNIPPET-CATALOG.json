@@ -1,0 +1,1923 @@
+{
+  "name": "CyberVex CodeVault",
+  "tagline": "Build Once. Reuse Anywhere.",
+  "version": "1.0.0",
+  "count": 105,
+  "categories": {
+    "ai": 4,
+    "animation": 4,
+    "api": 3,
+    "astro": 1,
+    "bash": 2,
+    "cli": 1,
+    "css": 12,
+    "database": 4,
+    "devops": 2,
+    "docker": 2,
+    "git": 2,
+    "html": 3,
+    "javascript": 12,
+    "nextjs": 4,
+    "nodejs": 7,
+    "nuxt": 1,
+    "other": 3,
+    "performance": 3,
+    "powershell": 1,
+    "python": 8,
+    "react": 8,
+    "security": 4,
+    "svelte": 2,
+    "sveltekit": 1,
+    "testing": 3,
+    "typescript": 6,
+    "vue": 2
+  },
+  "snippets": [
+    {
+      "id": "CVX-AI-001",
+      "name": "AI API Client (Anthropic Messages, retry + usage)",
+      "category": "ai",
+      "slug": "ai-client-retry",
+      "language": "JavaScript",
+      "framework": "Node.js 18+ (ESM), provider: Anthropic",
+      "difficulty": "Intermediate",
+      "description": "Small client for the Anthropic Messages API using `fetch`: reads key and model from env, retries 429/5xx with `retry-after`, tracks token usage.",
+      "files": [
+        "ai-client-retry.js"
+      ],
+      "dependencies": [
+        "Anthropic API account - https://docs.anthropic.com (no SDK required)"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/ai/ai-client-retry"
+    },
+    {
+      "id": "CVX-AI-002",
+      "name": "Server-Sent-Events Stream Reader",
+      "category": "ai",
+      "slug": "sse-stream-reader",
+      "language": "JavaScript",
+      "framework": "ES module (browser + Node 18+)",
+      "difficulty": "Advanced",
+      "description": "Parses `text/event-stream` responses from `fetch` (POST) into an async iterator of `{event, data}`; handles chunk boundaries and abort.",
+      "files": [
+        "sse-stream-reader.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/ai/sse-stream-reader"
+    },
+    {
+      "id": "CVX-AI-003",
+      "name": "Structured Output with Zod + Auto-repair",
+      "category": "ai",
+      "slug": "structured-output-zod",
+      "language": "TypeScript",
+      "framework": "Node.js 18+ + Zod (provider-agnostic)",
+      "difficulty": "Advanced",
+      "description": "Ask any LLM for JSON, extract it from fenced/prose output, validate with Zod, and retry once with the validation error fed back.",
+      "files": [
+        "structured-output-zod.ts"
+      ],
+      "dependencies": [
+        "zod@^3.23 - https://zod.dev - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/ai/structured-output-zod"
+    },
+    {
+      "id": "CVX-AI-004",
+      "name": "Conversation History Manager (token budget)",
+      "category": "ai",
+      "slug": "conversation-history",
+      "language": "TypeScript",
+      "framework": "Framework-independent",
+      "difficulty": "Intermediate",
+      "description": "Keeps a chat transcript within an approximate token budget by dropping oldest turns (system prompt preserved). Pluggable token estimator.",
+      "files": [
+        "conversation-history.ts"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/ai/conversation-history"
+    },
+    {
+      "id": "CVX-ANIM-001",
+      "name": "Interactive Particle Network (Canvas)",
+      "category": "animation",
+      "slug": "particle-canvas",
+      "language": "JavaScript",
+      "framework": "Canvas 2D",
+      "difficulty": "Intermediate",
+      "description": "Particles connected by lines when close, repelled by the pointer. HiDPI-aware, pauses off-screen/hidden tab, respects reduced motion.",
+      "files": [
+        "particle-canvas.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/animation/particle-canvas"
+    },
+    {
+      "id": "CVX-ANIM-002",
+      "name": "Typewriter Text Effect",
+      "category": "animation",
+      "slug": "typewriter",
+      "language": "JavaScript",
+      "framework": "ES module",
+      "difficulty": "Beginner",
+      "description": "Types and deletes a list of phrases with configurable speed and loop. Uses `textContent`, announces nothing noisy to screen readers (static fallback text in `aria-label`).",
+      "files": [
+        "typewriter.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/animation/typewriter"
+    },
+    {
+      "id": "CVX-ANIM-003",
+      "name": "Magnetic Hover Effect",
+      "category": "animation",
+      "slug": "magnetic-button",
+      "language": "JavaScript",
+      "framework": "ES module",
+      "difficulty": "Intermediate",
+      "description": "Elements gently follow the cursor within a radius and spring back on leave. Disabled for touch and reduced motion.",
+      "files": [
+        "magnetic-button.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/animation/magnetic-button"
+    },
+    {
+      "id": "CVX-ANIM-004",
+      "name": "Scroll Progress Bar (CSS scroll-timeline + JS fallback)",
+      "category": "animation",
+      "slug": "scroll-progress",
+      "language": "CSS + JavaScript",
+      "framework": "Framework-independent",
+      "difficulty": "Beginner",
+      "description": "Reading-progress bar using CSS `animation-timeline: scroll()` where supported, with a tiny rAF-throttled JS fallback.",
+      "files": [
+        "scroll-progress.css",
+        "scroll-progress.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/animation/scroll-progress"
+    },
+    {
+      "id": "CVX-API-001",
+      "name": "FastAPI App with Errors, CORS & Health",
+      "category": "api",
+      "slug": "fastapi-starter",
+      "language": "Python",
+      "framework": "FastAPI",
+      "difficulty": "Intermediate",
+      "description": "Production-minded FastAPI skeleton: typed settings, strict CORS from env, request-id middleware, consistent error JSON, `/healthz`, paginated list endpoint.",
+      "files": [
+        "fastapi_starter.py"
+      ],
+      "dependencies": [
+        "fastapi>=0.110 - https://fastapi.tiangolo.com - MIT",
+        "uvicorn>=0.29 - https://www.uvicorn.org - BSD-3",
+        "pydantic>=2.6 / pydantic-settings>=2.2 - https://docs.pydantic.dev - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/api/fastapi-starter"
+    },
+    {
+      "id": "CVX-API-002",
+      "name": "Express API Skeleton (Helmet, CORS, validation)",
+      "category": "api",
+      "slug": "express-api-starter",
+      "language": "JavaScript",
+      "framework": "Express 4/5 (ESM)",
+      "difficulty": "Intermediate",
+      "description": "Minimal Express server wiring Helmet, restricted CORS, JSON body limit, Zod validation middleware and 404/error handlers.",
+      "files": [
+        "express-api-starter.js"
+      ],
+      "dependencies": [
+        "express - https://expressjs.com - MIT",
+        "helmet - https://helmetjs.github.io - MIT",
+        "cors - https://github.com/expressjs/cors - MIT",
+        "zod - https://zod.dev - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/api/express-api-starter"
+    },
+    {
+      "id": "CVX-API-003",
+      "name": "JWT Auth Middleware (jose)",
+      "category": "api",
+      "slug": "jwt-auth-middleware",
+      "language": "JavaScript",
+      "framework": "Node.js 18+ / Express (ESM)",
+      "difficulty": "Advanced",
+      "description": "Verifies Bearer JWTs with `jose` (algorithm pinned, issuer/audience checked) and exposes `requireAuth` + `requireRole`.",
+      "files": [
+        "jwt-auth-middleware.js"
+      ],
+      "dependencies": [
+        "jose@^5 - https://github.com/panva/jose - MIT (`npm i jose`)"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/api/jwt-auth-middleware"
+    },
+    {
+      "id": "CVX-ASTRO-001",
+      "name": "Astro Base Layout with SEO",
+      "category": "astro",
+      "slug": "astro-layout",
+      "language": "Astro",
+      "framework": "Astro 4/5",
+      "difficulty": "Beginner",
+      "description": "`Layout.astro` with title/description props, canonical URL, Open Graph tags and a `<slot/>`.",
+      "files": [
+        "Layout.astro"
+      ],
+      "dependencies": [
+        "astro - https://astro.build - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/astro/astro-layout"
+    },
+    {
+      "id": "CVX-BASH-001",
+      "name": "Backup with Rotation",
+      "category": "bash",
+      "slug": "backup-rotate",
+      "language": "Bash",
+      "framework": "Bash 4+, tar",
+      "difficulty": "Intermediate",
+      "description": "Creates a timestamped `tar.gz` of a directory and keeps only the newest N archives. Strict mode and quoting throughout.",
+      "files": [
+        "backup-rotate.sh"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/bash/backup-rotate"
+    },
+    {
+      "id": "CVX-CLI-001",
+      "name": "Node CLI Template (no deps)",
+      "category": "cli",
+      "slug": "node-cli-template",
+      "language": "JavaScript",
+      "framework": "Node.js 18.3+ (ESM)",
+      "difficulty": "Beginner",
+      "description": "CLI using `node:util.parseArgs`: flags, help text, subcommand dispatch, ANSI colours that disable when not a TTY.",
+      "files": [
+        "node-cli-template.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/cli/node-cli-template"
+    },
+    {
+      "id": "CVX-CSS-001",
+      "name": "Design Tokens + Light/Dark Theme",
+      "category": "css",
+      "slug": "design-tokens-theme",
+      "language": "CSS",
+      "framework": "Framework-independent",
+      "difficulty": "Beginner",
+      "description": "CSS custom-property token system with light/dark themes via `data-theme`, system preference fallback, and an optional saffron (kesari) accent preset.",
+      "files": [
+        "design-tokens-theme.css"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/css/design-tokens-theme"
+    },
+    {
+      "id": "CVX-CSS-002",
+      "name": "Glass Panel (Glassmorphism)",
+      "category": "css",
+      "slug": "glass-panel",
+      "language": "CSS",
+      "framework": "Framework-independent",
+      "difficulty": "Beginner",
+      "description": "Frosted-glass surface with backdrop blur, graceful fallback when `backdrop-filter` is unsupported, and tunable variables.",
+      "files": [
+        "glass-panel.css"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/css/glass-panel"
+    },
+    {
+      "id": "CVX-CSS-003",
+      "name": "Animated Gradient Border",
+      "category": "css",
+      "slug": "animated-border",
+      "language": "CSS",
+      "framework": "Framework-independent",
+      "difficulty": "Intermediate",
+      "description": "Rotating conic-gradient border using `@property` for smooth angle animation; falls back to a static gradient in browsers without `@property`.",
+      "files": [
+        "animated-border.css"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/css/animated-border"
+    },
+    {
+      "id": "CVX-CSS-004",
+      "name": "Neon Glow Button System",
+      "category": "css",
+      "slug": "neon-glow-button",
+      "language": "CSS",
+      "framework": "Framework-independent",
+      "difficulty": "Beginner",
+      "description": "Button variants (solid, ghost, glow) with focus-visible rings, disabled state and size modifiers.",
+      "files": [
+        "neon-glow-button.css"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/css/neon-glow-button"
+    },
+    {
+      "id": "CVX-CSS-005",
+      "name": "Fluid Typography Scale",
+      "category": "css",
+      "slug": "fluid-typography",
+      "language": "CSS",
+      "framework": "Framework-independent",
+      "difficulty": "Beginner",
+      "description": "`clamp()`-based type scale that grows smoothly between 360px and 1280px viewports with sensible line-heights.",
+      "files": [
+        "fluid-typography.css"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/css/fluid-typography"
+    },
+    {
+      "id": "CVX-CSS-006",
+      "name": "Skeleton Loader",
+      "category": "css",
+      "slug": "skeleton-loader",
+      "language": "CSS",
+      "framework": "Framework-independent",
+      "difficulty": "Beginner",
+      "description": "Shimmering placeholder blocks (line, circle, card) for loading states; respects reduced motion.",
+      "files": [
+        "skeleton-loader.css"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/css/skeleton-loader"
+    },
+    {
+      "id": "CVX-CSS-007",
+      "name": "3D Tilt Card (CSS + 12-line JS)",
+      "category": "css",
+      "slug": "tilt-card-3d",
+      "language": "CSS + JavaScript",
+      "framework": "Framework-independent",
+      "difficulty": "Intermediate",
+      "description": "Pointer-driven 3D tilt with glare. CSS handles perspective and transforms; the tiny JS only sets two CSS variables.",
+      "files": [
+        "tilt-card-3d.css",
+        "tilt-card-3d.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/css/tilt-card-3d"
+    },
+    {
+      "id": "CVX-CSS-008",
+      "name": "Accessible CSS Tooltip",
+      "category": "css",
+      "slug": "css-tooltip",
+      "language": "CSS",
+      "framework": "Framework-independent",
+      "difficulty": "Beginner",
+      "description": "Pure-CSS tooltip using `data-tip`, shown on hover and keyboard focus. Four placements.",
+      "files": [
+        "css-tooltip.css"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/css/css-tooltip"
+    },
+    {
+      "id": "CVX-CSS-009",
+      "name": "Custom Scrollbar",
+      "category": "css",
+      "slug": "custom-scrollbar",
+      "language": "CSS",
+      "framework": "Framework-independent",
+      "difficulty": "Beginner",
+      "description": "Themed thin scrollbars using standard `scrollbar-color/width` with a WebKit fallback.",
+      "files": [
+        "custom-scrollbar.css"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/css/custom-scrollbar"
+    },
+    {
+      "id": "CVX-CSS-010",
+      "name": "Container-Query Card Layout",
+      "category": "css",
+      "slug": "container-query-cards",
+      "language": "CSS",
+      "framework": "Framework-independent",
+      "difficulty": "Intermediate",
+      "description": "Cards that switch from stacked to horizontal based on their own container width, not the viewport.",
+      "files": [
+        "container-query-cards.css"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/css/container-query-cards"
+    },
+    {
+      "id": "CVX-CSS-011",
+      "name": "Reduced-Motion + Focus Base",
+      "category": "css",
+      "slug": "reduced-motion-base",
+      "language": "CSS",
+      "framework": "Framework-independent",
+      "difficulty": "Beginner",
+      "description": "Accessibility base: honours `prefers-reduced-motion`, consistent focus rings, and a `.cvx-sr-only` helper.",
+      "files": [
+        "reduced-motion-base.css"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/css/reduced-motion-base"
+    },
+    {
+      "id": "CVX-CSS-012",
+      "name": "Responsive Grid & Stack Utilities",
+      "category": "css",
+      "slug": "grid-utilities",
+      "language": "CSS",
+      "framework": "Framework-independent",
+      "difficulty": "Beginner",
+      "description": "Auto-fit grid, holy-grail layout, stack/cluster/center primitives. No media queries needed for most cases.",
+      "files": [
+        "grid-utilities.css"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/css/grid-utilities"
+    },
+    {
+      "id": "CVX-DB-001",
+      "name": "SQLite Helper (better-sqlite3)",
+      "category": "database",
+      "slug": "sqlite-helper",
+      "language": "JavaScript",
+      "framework": "Node.js (ESM)",
+      "difficulty": "Beginner",
+      "description": "Opens SQLite with WAL, foreign keys on, runs migrations by `user_version`, and offers a transaction helper.",
+      "files": [
+        "sqlite-helper.js"
+      ],
+      "dependencies": [
+        "better-sqlite3 - https://github.com/WiseLibs/better-sqlite3 - MIT (native build; needs prebuilt binary or build tools)"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/database/sqlite-helper"
+    },
+    {
+      "id": "CVX-DB-002",
+      "name": "PostgreSQL Pool + Transaction Helper",
+      "category": "database",
+      "slug": "pg-pool-helper",
+      "language": "JavaScript",
+      "framework": "Node.js + node-postgres (ESM)",
+      "difficulty": "Intermediate",
+      "description": "Singleton pool, parameterised `query`, and `withTransaction` that rolls back on error and always releases the client.",
+      "files": [
+        "pg-pool-helper.js"
+      ],
+      "dependencies": [
+        "pg@^8 - https://node-postgres.com - MIT (`npm i pg`)"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/database/pg-pool-helper"
+    },
+    {
+      "id": "CVX-DB-003",
+      "name": "Prisma Client Singleton (Next.js dev-safe)",
+      "category": "database",
+      "slug": "prisma-singleton",
+      "language": "TypeScript",
+      "framework": "Prisma 5/6 + Next.js",
+      "difficulty": "Beginner",
+      "description": "Prevents 'too many connections' from hot-reload by caching `PrismaClient` on `globalThis` in development.",
+      "files": [
+        "prisma-singleton.ts"
+      ],
+      "dependencies": [
+        "@prisma/client + prisma@^5 - https://www.prisma.io - Apache-2.0"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/database/prisma-singleton"
+    },
+    {
+      "id": "CVX-DB-004",
+      "name": "Generic Repository Pattern (in-memory + interface)",
+      "category": "database",
+      "slug": "repository-pattern-ts",
+      "language": "TypeScript",
+      "framework": "Framework-independent",
+      "difficulty": "Intermediate",
+      "description": "A `Repository<T>` interface with an in-memory implementation for tests, so business logic is not tied to a specific database.",
+      "files": [
+        "repository-pattern.ts"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/database/repository-pattern-ts"
+    },
+    {
+      "id": "CVX-DEVOPS-001",
+      "name": "GitHub Actions: Node CI",
+      "category": "devops",
+      "slug": "github-actions-node-ci",
+      "language": "YAML",
+      "framework": "GitHub Actions",
+      "difficulty": "Beginner",
+      "description": "CI workflow: checkout, Node matrix (20/22), cached `npm ci`, lint, test, build. Least-privilege permissions and concurrency cancel.",
+      "files": [
+        "node-ci.yml"
+      ],
+      "dependencies": [
+        "GitHub Actions - https://docs.github.com/actions"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/devops/github-actions-node-ci"
+    },
+    {
+      "id": "CVX-DEVOPS-002",
+      "name": "Dependabot Config (npm, pip, actions, docker)",
+      "category": "devops",
+      "slug": "dependabot-config",
+      "language": "YAML",
+      "framework": "GitHub",
+      "difficulty": "Beginner",
+      "description": "Weekly grouped dependency updates for npm, pip, GitHub Actions and Docker.",
+      "files": [
+        "dependabot.yml"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/devops/dependabot-config"
+    },
+    {
+      "id": "CVX-DEVOPS-003",
+      "name": "Node.js Multi-stage Dockerfile",
+      "category": "docker",
+      "slug": "node-dockerfile",
+      "language": "Dockerfile",
+      "framework": "Docker",
+      "difficulty": "Intermediate",
+      "description": "Small, non-root production image: deps layer cached, prod-only node_modules, healthcheck, `tini`-style signal handling via `--init` guidance.",
+      "files": [
+        "Dockerfile",
+        ".dockerignore"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/docker/node-dockerfile"
+    },
+    {
+      "id": "CVX-DEVOPS-004",
+      "name": "Docker Compose: App + Postgres + Healthcheck",
+      "category": "docker",
+      "slug": "compose-app-postgres",
+      "language": "YAML",
+      "framework": "Docker Compose",
+      "difficulty": "Intermediate",
+      "description": "Local dev stack: app waits for a healthy Postgres, named volume for data, env from `.env`.",
+      "files": [
+        "docker-compose.yml",
+        ".env.example"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/docker/compose-app-postgres"
+    },
+    {
+      "id": "CVX-GIT-001",
+      "name": "Full-stack .gitignore",
+      "category": "git",
+      "slug": "gitignore-fullstack",
+      "language": "Gitignore",
+      "framework": "Git",
+      "difficulty": "Beginner",
+      "description": "Ignore rules for Node, Python, env files, build output, editors and OS junk.",
+      "files": [
+        "gitignore-fullstack.gitignore"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/git/gitignore-fullstack"
+    },
+    {
+      "id": "CVX-GIT-002",
+      "name": "Issue & Pull Request Templates",
+      "category": "git",
+      "slug": "github-templates",
+      "language": "Markdown/YAML",
+      "framework": "GitHub",
+      "difficulty": "Beginner",
+      "description": "Bug report issue form, feature request form and a PR checklist.",
+      "files": [
+        "bug_report.yml",
+        "feature_request.yml",
+        "PULL_REQUEST_TEMPLATE.md"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/git/github-templates"
+    },
+    {
+      "id": "CVX-GIT-003",
+      "name": "Git Safe Sync Script",
+      "category": "bash",
+      "slug": "git-safe-sync",
+      "language": "Bash",
+      "framework": "Bash 4+ / Git",
+      "difficulty": "Beginner",
+      "description": "Fetches, shows incoming commits, and fast-forwards only. Refuses to run with uncommitted changes. Never force-pushes.",
+      "files": [
+        "git-safe-sync.sh"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/bash/git-safe-sync"
+    },
+    {
+      "id": "CVX-HTML-001",
+      "name": "<cvx-modal> Web Component",
+      "category": "html",
+      "slug": "cvx-modal-element",
+      "language": "JavaScript",
+      "framework": "Web Components (Shadow DOM)",
+      "difficulty": "Intermediate",
+      "description": "Framework-free custom element wrapping native `<dialog>`: `open`/`close()` API, `cvx-close` event, slotted content, ARIA labelling.",
+      "files": [
+        "cvx-modal-element.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/html/cvx-modal-element"
+    },
+    {
+      "id": "CVX-HTML-002",
+      "name": "<cvx-code> Code Block with Copy",
+      "category": "html",
+      "slug": "cvx-copy-code-element",
+      "language": "JavaScript",
+      "framework": "Web Components",
+      "difficulty": "Beginner",
+      "description": "Code panel custom element with language label and copy button. Content is set via `textContent` (no HTML injection).",
+      "files": [
+        "cvx-copy-code-element.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/html/cvx-copy-code-element"
+    },
+    {
+      "id": "CVX-HTML-003",
+      "name": "Semantic Landing Page Template",
+      "category": "html",
+      "slug": "landing-page-template",
+      "language": "HTML + CSS",
+      "framework": "Standalone",
+      "difficulty": "Beginner",
+      "description": "Accessible, responsive single-file landing page: skip link, header, hero, features, pricing, FAQ (`<details>`), footer. Uses system fonts and no external requests.",
+      "files": [
+        "index.html"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/html/landing-page-template"
+    },
+    {
+      "id": "CVX-JS-001",
+      "name": "Debounce & Throttle (with cancel/flush)",
+      "category": "javascript",
+      "slug": "debounce-throttle",
+      "language": "JavaScript",
+      "framework": "ES module",
+      "difficulty": "Beginner",
+      "description": "Debounce (leading/trailing) and throttle utilities that expose `cancel()` and `flush()` for clean disposal.",
+      "files": [
+        "debounce-throttle.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/javascript/debounce-throttle"
+    },
+    {
+      "id": "CVX-JS-002",
+      "name": "Scroll Reveal Engine",
+      "category": "javascript",
+      "slug": "scroll-reveal",
+      "language": "JavaScript + CSS",
+      "framework": "Framework-independent",
+      "difficulty": "Intermediate",
+      "description": "IntersectionObserver-based reveal-on-scroll with stagger, directions, once/repeat modes and automatic reduced-motion bypass.",
+      "files": [
+        "scroll-reveal.css",
+        "scroll-reveal.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/javascript/scroll-reveal"
+    },
+    {
+      "id": "CVX-JS-003",
+      "name": "Clipboard Manager",
+      "category": "javascript",
+      "slug": "clipboard-manager",
+      "language": "JavaScript",
+      "framework": "ES module",
+      "difficulty": "Beginner",
+      "description": "Copy/paste helpers with async Clipboard API and an `execCommand` fallback for insecure contexts or older browsers; includes a one-line `data-cvx-copy` binder.",
+      "files": [
+        "clipboard-manager.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/javascript/clipboard-manager"
+    },
+    {
+      "id": "CVX-JS-004",
+      "name": "Keyboard Shortcut Manager",
+      "category": "javascript",
+      "slug": "keyboard-shortcuts",
+      "language": "JavaScript",
+      "framework": "ES module",
+      "difficulty": "Intermediate",
+      "description": "Register shortcuts like `mod+k` (Cmd on Mac, Ctrl elsewhere) and `g i` key sequences. Ignores typing in inputs unless allowed.",
+      "files": [
+        "keyboard-shortcuts.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/javascript/keyboard-shortcuts"
+    },
+    {
+      "id": "CVX-JS-005",
+      "name": "Fetch Client: Timeout, Retry, JSON",
+      "category": "javascript",
+      "slug": "fetch-client",
+      "language": "JavaScript",
+      "framework": "ES module (browser + Node 18+)",
+      "difficulty": "Intermediate",
+      "description": "Small `fetch` wrapper with timeout via AbortController, exponential backoff with jitter on network/5xx/429 errors, JSON helpers and a typed `HttpError`.",
+      "files": [
+        "fetch-client.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/javascript/fetch-client"
+    },
+    {
+      "id": "CVX-JS-006",
+      "name": "Safe Storage with TTL & Namespacing",
+      "category": "javascript",
+      "slug": "storage-store",
+      "language": "JavaScript",
+      "framework": "ES module",
+      "difficulty": "Beginner",
+      "description": "`localStorage`/`sessionStorage` wrapper that never throws (private mode, quota), JSON-serialises, namespaces keys and supports expiry.",
+      "files": [
+        "storage-store.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/javascript/storage-store"
+    },
+    {
+      "id": "CVX-JS-007",
+      "name": "Typed-ish Event Bus (pub/sub)",
+      "category": "javascript",
+      "slug": "event-bus",
+      "language": "JavaScript",
+      "framework": "ES module",
+      "difficulty": "Beginner",
+      "description": "Tiny pub/sub with `on`, `once`, `off`, wildcard `*` listener and unsubscribe functions. Errors in one listener do not break others.",
+      "files": [
+        "event-bus.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/javascript/event-bus"
+    },
+    {
+      "id": "CVX-JS-008",
+      "name": "DOM Utilities ($, $$, h, delegate)",
+      "category": "javascript",
+      "slug": "dom-utils",
+      "language": "JavaScript",
+      "framework": "ES module",
+      "difficulty": "Beginner",
+      "description": "Query shortcuts, hyperscript-style element builder `h()`, safe event delegation and `onReady`. Builds text via `textContent` to avoid XSS.",
+      "files": [
+        "dom-utils.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/javascript/dom-utils"
+    },
+    {
+      "id": "CVX-JS-009",
+      "name": "Memoize + LRU Cache",
+      "category": "javascript",
+      "slug": "memoize-lru",
+      "language": "JavaScript",
+      "framework": "ES module",
+      "difficulty": "Intermediate",
+      "description": "LRU cache with optional TTL and a `memoize()` wrapper (sync or async, de-duplicates in-flight promises).",
+      "files": [
+        "memoize-lru.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/javascript/memoize-lru"
+    },
+    {
+      "id": "CVX-JS-010",
+      "name": "Declarative Form Validator",
+      "category": "javascript",
+      "slug": "form-validator",
+      "language": "JavaScript",
+      "framework": "ES module",
+      "difficulty": "Intermediate",
+      "description": "Rule-based form validation (required, email, minLength, pattern, match, custom) with accessible `aria-invalid` + error messages.",
+      "files": [
+        "form-validator.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/javascript/form-validator"
+    },
+    {
+      "id": "CVX-JS-011",
+      "name": "Toast Notifications (Vanilla)",
+      "category": "javascript",
+      "slug": "toast-vanilla",
+      "language": "JavaScript + CSS",
+      "framework": "Framework-independent",
+      "difficulty": "Intermediate",
+      "description": "Accessible toast system (`role=status`/`alert`), queue limit, auto-dismiss with hover pause, 4 variants.",
+      "files": [
+        "toast-vanilla.css",
+        "toast-vanilla.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/javascript/toast-vanilla"
+    },
+    {
+      "id": "CVX-JS-012",
+      "name": "Async Utilities: Pool, Retry, Timeout, Sleep",
+      "category": "javascript",
+      "slug": "promise-pool",
+      "language": "JavaScript",
+      "framework": "ES module (browser + Node)",
+      "difficulty": "Intermediate",
+      "description": "Run N async tasks with a concurrency cap, retry with backoff, timeout wrapper, and abortable sleep.",
+      "files": [
+        "promise-pool.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/javascript/promise-pool"
+    },
+    {
+      "id": "CVX-NEXT-001",
+      "name": "SEO Metadata Generator",
+      "category": "nextjs",
+      "slug": "seo-metadata",
+      "language": "TypeScript",
+      "framework": "Next.js 14/15 App Router",
+      "difficulty": "Beginner",
+      "description": "`buildMetadata()` helper producing title template, canonical, Open Graph and Twitter tags for `generateMetadata`.",
+      "files": [
+        "seo-metadata.ts"
+      ],
+      "dependencies": [
+        "next@^14 || ^15 (App Router) - https://nextjs.org - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/nextjs/seo-metadata"
+    },
+    {
+      "id": "CVX-NEXT-002",
+      "name": "sitemap.ts + robots.ts",
+      "category": "nextjs",
+      "slug": "sitemap-robots",
+      "language": "TypeScript",
+      "framework": "Next.js 14/15 App Router",
+      "difficulty": "Beginner",
+      "description": "Drop-in `app/sitemap.ts` and `app/robots.ts` using Next's file conventions.",
+      "files": [
+        "sitemap.ts",
+        "robots.ts"
+      ],
+      "dependencies": [
+        "next@^14 || ^15 (App Router) - https://nextjs.org - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/nextjs/sitemap-robots"
+    },
+    {
+      "id": "CVX-NEXT-003",
+      "name": "Route Handler Wrapper (validation + errors)",
+      "category": "nextjs",
+      "slug": "api-route-handler",
+      "language": "TypeScript",
+      "framework": "Next.js 14/15 App Router",
+      "difficulty": "Intermediate",
+      "description": "`handler()` wrapper for `route.ts`: Zod body validation, consistent JSON errors, and no stack leaks.",
+      "files": [
+        "api-route-handler.ts"
+      ],
+      "dependencies": [
+        "next@^14 || ^15 (App Router) - https://nextjs.org - MIT",
+        "zod@^3.23 - https://zod.dev - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/nextjs/api-route-handler"
+    },
+    {
+      "id": "CVX-NEXT-004",
+      "name": "Security Headers Middleware",
+      "category": "nextjs",
+      "slug": "security-middleware",
+      "language": "TypeScript",
+      "framework": "Next.js 14/15 App Router",
+      "difficulty": "Intermediate",
+      "description": "`middleware.ts` that sets CSP (nonce-based), HSTS, X-Content-Type-Options, Referrer-Policy and Permissions-Policy.",
+      "files": [
+        "security-middleware.ts"
+      ],
+      "dependencies": [
+        "next@^14 || ^15 (App Router) - https://nextjs.org - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/nextjs/security-middleware"
+    },
+    {
+      "id": "CVX-NODE-001",
+      "name": "Zero-dependency JSON Logger",
+      "category": "nodejs",
+      "slug": "logger",
+      "language": "JavaScript",
+      "framework": "Node.js 18+ (ESM)",
+      "difficulty": "Beginner",
+      "description": "Leveled structured logger with child loggers, timestamps, JSON output in production and pretty colours in development. Redacts sensitive keys.",
+      "files": [
+        "logger.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/nodejs/logger"
+    },
+    {
+      "id": "CVX-NODE-002",
+      "name": "Graceful Shutdown",
+      "category": "nodejs",
+      "slug": "graceful-shutdown",
+      "language": "JavaScript",
+      "framework": "Node.js 18+ (ESM)",
+      "difficulty": "Intermediate",
+      "description": "Handles SIGINT/SIGTERM: stops accepting connections, runs cleanup hooks (DB, queues) with a hard timeout, and exits with the right code.",
+      "files": [
+        "graceful-shutdown.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/nodejs/graceful-shutdown"
+    },
+    {
+      "id": "CVX-NODE-003",
+      "name": "Dependency-free Env Validator",
+      "category": "nodejs",
+      "slug": "env-validator",
+      "language": "JavaScript",
+      "framework": "Node.js 18+ (ESM)",
+      "difficulty": "Beginner",
+      "description": "Validate required/typed environment variables without libraries. Collects all problems and throws once.",
+      "files": [
+        "env-validator.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/nodejs/env-validator"
+    },
+    {
+      "id": "CVX-NODE-004",
+      "name": "Express Error Handling Kit",
+      "category": "nodejs",
+      "slug": "express-error-handling",
+      "language": "JavaScript",
+      "framework": "Express 4/5 (ESM)",
+      "difficulty": "Intermediate",
+      "description": "`AppError`, `asyncHandler`, 404 handler and a central error middleware that returns consistent JSON and hides internals in production.",
+      "files": [
+        "express-error-handling.js"
+      ],
+      "dependencies": [
+        "express@^4.19 or ^5 - https://expressjs.com - MIT (`npm i express`)"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/nodejs/express-error-handling"
+    },
+    {
+      "id": "CVX-NODE-005",
+      "name": "In-memory Rate Limiter Middleware",
+      "category": "nodejs",
+      "slug": "rate-limiter",
+      "language": "JavaScript",
+      "framework": "Express/Connect (ESM)",
+      "difficulty": "Intermediate",
+      "description": "Sliding-window limiter with per-key buckets, standard `RateLimit-*` headers and automatic cleanup. Pluggable key function.",
+      "files": [
+        "rate-limiter.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/nodejs/rate-limiter"
+    },
+    {
+      "id": "CVX-NODE-006",
+      "name": "Webhook HMAC Signature Verification",
+      "category": "nodejs",
+      "slug": "webhook-verify",
+      "language": "JavaScript",
+      "framework": "Node.js 18+ (ESM)",
+      "difficulty": "Intermediate",
+      "description": "Constant-time HMAC-SHA256 verification with timestamp tolerance to reduce replay attacks. Works with the raw request body.",
+      "files": [
+        "webhook-verify.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/nodejs/webhook-verify"
+    },
+    {
+      "id": "CVX-NODE-007",
+      "name": "Health & Readiness Endpoints",
+      "category": "nodejs",
+      "slug": "health-check",
+      "language": "JavaScript",
+      "framework": "Express/Node http (ESM)",
+      "difficulty": "Beginner",
+      "description": "`/healthz` (liveness) and `/readyz` (readiness) with pluggable dependency checks and per-check timeouts.",
+      "files": [
+        "health-check.js"
+      ],
+      "dependencies": [
+        "express@^4.19 or ^5 - https://expressjs.com - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/nodejs/health-check"
+    },
+    {
+      "id": "CVX-NUXT-001",
+      "name": "Nuxt Server Route with Validation",
+      "category": "nuxt",
+      "slug": "server-api-handler",
+      "language": "TypeScript",
+      "framework": "Nuxt 3 (Nitro)",
+      "difficulty": "Intermediate",
+      "description": "`server/api/items.post.ts` using `readValidatedBody` + Zod and `createError` for proper status codes.",
+      "files": [
+        "items.post.ts"
+      ],
+      "dependencies": [
+        "nuxt@^3 - https://nuxt.com - MIT",
+        "zod@^3.23 - https://zod.dev - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/nuxt/server-api-handler"
+    },
+    {
+      "id": "CVX-OTHER-001",
+      "name": "WebSocket with Auto-Reconnect & Heartbeat",
+      "category": "other",
+      "slug": "websocket-reconnect",
+      "language": "JavaScript",
+      "framework": "ES module (browser)",
+      "difficulty": "Intermediate",
+      "description": "Reconnecting WebSocket: exponential backoff with jitter, ping/pong heartbeat, message queue while offline and clean `close()`.",
+      "files": [
+        "websocket-reconnect.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/other/websocket-reconnect"
+    },
+    {
+      "id": "CVX-OTHER-002",
+      "name": "Service Worker: Offline Cache (stale-while-revalidate)",
+      "category": "other",
+      "slug": "service-worker-cache",
+      "language": "JavaScript",
+      "framework": "Service Worker",
+      "difficulty": "Advanced",
+      "description": "Precaches an app shell and serves other GET requests stale-while-revalidate with versioned cache cleanup.",
+      "files": [
+        "service-worker-cache.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/other/service-worker-cache"
+    },
+    {
+      "id": "CVX-OTHER-003",
+      "name": "SQL Pagination & Upsert Patterns",
+      "category": "other",
+      "slug": "sql-pagination-patterns",
+      "language": "SQL",
+      "framework": "PostgreSQL / SQLite",
+      "difficulty": "Intermediate",
+      "description": "Keyset (cursor) pagination, offset pagination, soft-delete view and idempotent upsert. Commented and parameterised.",
+      "files": [
+        "pagination-and-upsert.sql"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/other/sql-pagination-patterns"
+    },
+    {
+      "id": "CVX-PERF-001",
+      "name": "Lazy Loading for Images & Iframes",
+      "category": "performance",
+      "slug": "lazy-media",
+      "language": "JavaScript",
+      "framework": "ES module",
+      "difficulty": "Beginner",
+      "description": "IntersectionObserver lazy-loader for `data-src`/`data-srcset` with a native `loading=lazy` fast path and blur-up class.",
+      "files": [
+        "lazy-media.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/performance/lazy-media"
+    },
+    {
+      "id": "CVX-PERF-002",
+      "name": "Web Vitals Reporter (no dependency)",
+      "category": "performance",
+      "slug": "web-vitals-reporter",
+      "language": "JavaScript",
+      "framework": "ES module (browser)",
+      "difficulty": "Intermediate",
+      "description": "Collects LCP, CLS and INP-approximation with PerformanceObserver and sends via `sendBeacon` when the page is hidden.",
+      "files": [
+        "web-vitals-reporter.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/performance/web-vitals-reporter"
+    },
+    {
+      "id": "CVX-PERF-003",
+      "name": "Inline Web Worker Task Runner",
+      "category": "performance",
+      "slug": "worker-task",
+      "language": "JavaScript",
+      "framework": "ES module (browser)",
+      "difficulty": "Intermediate",
+      "description": "Run a pure function in a Web Worker created from a Blob, returning a Promise. Terminates the worker on completion.",
+      "files": [
+        "worker-task.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/performance/worker-task"
+    },
+    {
+      "id": "CVX-PS-001",
+      "name": "PowerShell: Folder Size Report",
+      "category": "powershell",
+      "slug": "folder-size-report",
+      "language": "PowerShell",
+      "framework": "PowerShell 5.1 / 7+",
+      "difficulty": "Beginner",
+      "description": "Lists the largest subfolders under a path with sizes in MB. Read-only.",
+      "files": [
+        "folder-size-report.ps1"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/powershell/folder-size-report"
+    },
+    {
+      "id": "CVX-PY-001",
+      "name": "File Organizer CLI",
+      "category": "python",
+      "slug": "file-organizer",
+      "language": "Python",
+      "framework": "Python 3.10+ (stdlib only)",
+      "difficulty": "Beginner",
+      "description": "Sorts files in a folder into Images/Videos/Docs/Archives/Code/Other subfolders. Dry-run by default; never overwrites (adds a numeric suffix).",
+      "files": [
+        "file-organizer.py"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/python/file-organizer"
+    },
+    {
+      "id": "CVX-PY-002",
+      "name": "Duplicate File Finder (hash-based)",
+      "category": "python",
+      "slug": "duplicate-finder",
+      "language": "Python",
+      "framework": "Python 3.10+ (stdlib only)",
+      "difficulty": "Intermediate",
+      "description": "Finds duplicate files by size first, then SHA-256 of chunks. Read-only: reports duplicates, never deletes.",
+      "files": [
+        "duplicate-finder.py"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/python/duplicate-finder"
+    },
+    {
+      "id": "CVX-PY-003",
+      "name": "Logging Config (console + rotating file + JSON)",
+      "category": "python",
+      "slug": "logging-config",
+      "language": "Python",
+      "framework": "Python 3.10+ (stdlib only)",
+      "difficulty": "Beginner",
+      "description": "`setup_logging()` with coloured console, size-rotating file handler and optional JSON formatter.",
+      "files": [
+        "logging_config.py"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/python/logging-config"
+    },
+    {
+      "id": "CVX-PY-004",
+      "name": "HTTP Client with Retry (httpx)",
+      "category": "python",
+      "slug": "http-retry",
+      "language": "Python",
+      "framework": "Python 3.10+ + httpx",
+      "difficulty": "Intermediate",
+      "description": "Sync helper around httpx with timeouts, exponential backoff + jitter, honours `Retry-After`, retries only safe conditions.",
+      "files": [
+        "http_retry.py"
+      ],
+      "dependencies": [
+        "httpx>=0.27,<1 - https://www.python-httpx.org - BSD-3 (`pip install httpx`)"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/python/http-retry"
+    },
+    {
+      "id": "CVX-PY-005",
+      "name": "Safe Subprocess Runner",
+      "category": "python",
+      "slug": "safe-subprocess",
+      "language": "Python",
+      "framework": "Python 3.10+ (stdlib only)",
+      "difficulty": "Intermediate",
+      "description": "Runs commands as an argument list (never `shell=True`), with timeout, captured output and a typed result.",
+      "files": [
+        "safe_subprocess.py"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/python/safe-subprocess"
+    },
+    {
+      "id": "CVX-PY-006",
+      "name": "JSON & CSV Utilities",
+      "category": "python",
+      "slug": "json-csv-utils",
+      "language": "Python",
+      "framework": "Python 3.10+ (stdlib only)",
+      "difficulty": "Beginner",
+      "description": "Atomic JSON writes (temp file + rename), safe JSON reads with default, CSV <-> list-of-dicts helpers with UTF-8-sig for Excel.",
+      "files": [
+        "json_csv_utils.py"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/python/json-csv-utils"
+    },
+    {
+      "id": "CVX-PY-007",
+      "name": "Async Concurrency Pool (asyncio)",
+      "category": "python",
+      "slug": "async-pool",
+      "language": "Python",
+      "framework": "Python 3.10+ (stdlib only)",
+      "difficulty": "Intermediate",
+      "description": "Run coroutines with a concurrency limit and collect results/errors in order; includes `retry_async` with backoff.",
+      "files": [
+        "async_pool.py"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/python/async-pool"
+    },
+    {
+      "id": "CVX-PY-008",
+      "name": "Typer CLI Template",
+      "category": "python",
+      "slug": "typer-cli-template",
+      "language": "Python",
+      "framework": "Python 3.10+ + Typer + Rich",
+      "difficulty": "Intermediate",
+      "description": "CLI skeleton with subcommands, options, progress bar, pretty tables and clean exit codes.",
+      "files": [
+        "typer-cli-template.py"
+      ],
+      "dependencies": [
+        "typer>=0.12 - https://typer.tiangolo.com - MIT",
+        "rich>=13 - https://rich.readthedocs.io - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/python/typer-cli-template"
+    },
+    {
+      "id": "CVX-REACT-001",
+      "name": "useDebounce / useDebouncedCallback",
+      "category": "react",
+      "slug": "use-debounce",
+      "language": "TypeScript",
+      "framework": "React 18/19",
+      "difficulty": "Beginner",
+      "description": "Debounce a value or a callback. Cleans up timers on unmount.",
+      "files": [
+        "use-debounce.ts"
+      ],
+      "dependencies": [
+        "react@^18.2 || ^19 - https://react.dev - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/react/use-debounce"
+    },
+    {
+      "id": "CVX-REACT-002",
+      "name": "useLocalStorage (SSR-safe, cross-tab)",
+      "category": "react",
+      "slug": "use-local-storage",
+      "language": "TypeScript",
+      "framework": "React 18/19",
+      "difficulty": "Intermediate",
+      "description": "Persistent state backed by localStorage using `useSyncExternalStore` - hydration-safe and synced across tabs.",
+      "files": [
+        "use-local-storage.ts"
+      ],
+      "dependencies": [
+        "react@^18.2 || ^19 - https://react.dev - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/react/use-local-storage"
+    },
+    {
+      "id": "CVX-REACT-003",
+      "name": "useMediaQuery + Breakpoints",
+      "category": "react",
+      "slug": "use-media-query",
+      "language": "TypeScript",
+      "framework": "React 18/19",
+      "difficulty": "Beginner",
+      "description": "Subscribe to any CSS media query; includes `usePrefersReducedMotion` and `useIsMobile`.",
+      "files": [
+        "use-media-query.ts"
+      ],
+      "dependencies": [
+        "react@^18.2 || ^19 - https://react.dev - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/react/use-media-query"
+    },
+    {
+      "id": "CVX-REACT-004",
+      "name": "useInView (IntersectionObserver)",
+      "category": "react",
+      "slug": "use-in-view",
+      "language": "TypeScript",
+      "framework": "React 18/19",
+      "difficulty": "Beginner",
+      "description": "Know when an element is visible; supports `once` for reveal-on-scroll and lazy-loading.",
+      "files": [
+        "use-in-view.ts"
+      ],
+      "dependencies": [
+        "react@^18.2 || ^19 - https://react.dev - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/react/use-in-view"
+    },
+    {
+      "id": "CVX-REACT-005",
+      "name": "useFetch (abort, loading, error)",
+      "category": "react",
+      "slug": "use-fetch",
+      "language": "TypeScript",
+      "framework": "React 18/19",
+      "difficulty": "Intermediate",
+      "description": "Minimal data-fetching hook with AbortController, race-condition safety and manual `refetch`. For production caching use TanStack Query.",
+      "files": [
+        "use-fetch.ts"
+      ],
+      "dependencies": [
+        "react@^18.2 || ^19 - https://react.dev - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/react/use-fetch"
+    },
+    {
+      "id": "CVX-REACT-006",
+      "name": "Error Boundary with Reset",
+      "category": "react",
+      "slug": "error-boundary",
+      "language": "TypeScript",
+      "framework": "React 18/19",
+      "difficulty": "Beginner",
+      "description": "Class-based boundary with fallback render prop, `onError` reporting and `resetKeys` for automatic recovery.",
+      "files": [
+        "error-boundary.tsx"
+      ],
+      "dependencies": [
+        "react@^18.2 || ^19 - https://react.dev - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/react/error-boundary"
+    },
+    {
+      "id": "CVX-REACT-007",
+      "name": "Toast Provider + useToast",
+      "category": "react",
+      "slug": "toast-provider",
+      "language": "TypeScript",
+      "framework": "React 18/19",
+      "difficulty": "Intermediate",
+      "description": "Context-based toast system with auto-dismiss, ARIA live region and no external dependencies.",
+      "files": [
+        "toast-provider.tsx"
+      ],
+      "dependencies": [
+        "react@^18.2 || ^19 - https://react.dev - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/react/toast-provider"
+    },
+    {
+      "id": "CVX-REACT-008",
+      "name": "Accessible Modal (native <dialog>)",
+      "category": "react",
+      "slug": "accessible-modal",
+      "language": "TypeScript",
+      "framework": "React 18/19",
+      "difficulty": "Intermediate",
+      "description": "Modal built on the native `<dialog>` element: focus trap, Escape to close and backdrop click handled by the browser.",
+      "files": [
+        "accessible-modal.tsx"
+      ],
+      "dependencies": [
+        "react@^18.2 || ^19 - https://react.dev - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/react/accessible-modal"
+    },
+    {
+      "id": "CVX-SEC-001",
+      "name": "Password Hashing (Argon2id via argon2)",
+      "category": "security",
+      "slug": "password-hashing",
+      "language": "JavaScript",
+      "framework": "Node.js (ESM)",
+      "difficulty": "Intermediate",
+      "description": "`hashPassword` / `verifyPassword` using the maintained `argon2` package with OWASP-aligned parameters and rehash detection.",
+      "files": [
+        "password-hashing.js"
+      ],
+      "dependencies": [
+        "argon2@^0.40 - https://github.com/ranisalt/node-argon2 - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/security/password-hashing"
+    },
+    {
+      "id": "CVX-SEC-002",
+      "name": "Safe Path Join (anti path traversal)",
+      "category": "security",
+      "slug": "safe-path-join",
+      "language": "JavaScript",
+      "framework": "Node.js (ESM)",
+      "difficulty": "Beginner",
+      "description": "Resolves user-supplied relative paths inside a base directory and throws if the result escapes it (including via symlinks).",
+      "files": [
+        "safe-path-join.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/security/safe-path-join"
+    },
+    {
+      "id": "CVX-SEC-003",
+      "name": "HTML Escape & URL Allow-list",
+      "category": "security",
+      "slug": "sanitize-escape",
+      "language": "JavaScript",
+      "framework": "ES module (browser + Node)",
+      "difficulty": "Beginner",
+      "description": "`escapeHtml` for text contexts and `safeUrl` that only allows http(s)/mailto - blocks `javascript:` links.",
+      "files": [
+        "sanitize-escape.js"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": true,
+      "path": "snippets/security/sanitize-escape"
+    },
+    {
+      "id": "CVX-SEC-004",
+      "name": "CSRF Token (signed double-submit)",
+      "category": "security",
+      "slug": "csrf-double-submit",
+      "language": "JavaScript",
+      "framework": "Express (ESM)",
+      "difficulty": "Advanced",
+      "description": "HMAC-signed double-submit cookie CSRF protection for cookie-authenticated Express apps.",
+      "files": [
+        "csrf-double-submit.js"
+      ],
+      "dependencies": [
+        "cookie-parser - https://github.com/expressjs/cookie-parser - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/security/csrf-double-submit"
+    },
+    {
+      "id": "CVX-SVELTE-001",
+      "name": "click-outside Action",
+      "category": "svelte",
+      "slug": "click-outside",
+      "language": "TypeScript",
+      "framework": "Svelte 4/5",
+      "difficulty": "Beginner",
+      "description": "Svelte action that calls a callback when a click or touch happens outside an element (menus, dropdowns).",
+      "files": [
+        "click-outside.ts"
+      ],
+      "dependencies": [
+        "svelte@^5 - https://svelte.dev - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/svelte/click-outside"
+    },
+    {
+      "id": "CVX-SVELTE-002",
+      "name": "Persistent Store (localStorage)",
+      "category": "svelte",
+      "slug": "persistent-store",
+      "language": "TypeScript",
+      "framework": "Svelte 4/5 (stores)",
+      "difficulty": "Beginner",
+      "description": "Writable store synced to localStorage, safe on the server (SvelteKit SSR) and across tabs.",
+      "files": [
+        "persistent-store.ts"
+      ],
+      "dependencies": [
+        "svelte@^5 - https://svelte.dev - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/svelte/persistent-store"
+    },
+    {
+      "id": "CVX-SVELTE-003",
+      "name": "SvelteKit Form Action with Zod",
+      "category": "sveltekit",
+      "slug": "form-action-zod",
+      "language": "TypeScript",
+      "framework": "SvelteKit 2",
+      "difficulty": "Intermediate",
+      "description": "`+page.server.ts` default action validating FormData with Zod and returning field errors via `fail()`; includes the `+page.svelte` using `use:enhance`.",
+      "files": [
+        "+page.server.ts",
+        "+page.svelte"
+      ],
+      "dependencies": [
+        "@sveltejs/kit@^2 - https://svelte.dev/docs/kit - MIT",
+        "zod@^3.23 - https://zod.dev - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/sveltekit/form-action-zod"
+    },
+    {
+      "id": "CVX-TEST-001",
+      "name": "Vitest Config + Example Tests",
+      "category": "testing",
+      "slug": "vitest-setup",
+      "language": "TypeScript",
+      "framework": "Vitest",
+      "difficulty": "Beginner",
+      "description": "`vitest.config.ts` with coverage thresholds, jsdom option, plus an example test with fake timers for debounce.",
+      "files": [
+        "vitest.config.ts",
+        "debounce.test.ts"
+      ],
+      "dependencies": [
+        "vitest - https://vitest.dev - MIT",
+        "@vitest/coverage-v8 - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/testing/vitest-setup"
+    },
+    {
+      "id": "CVX-TEST-002",
+      "name": "Pytest Fixtures & Parametrize Patterns",
+      "category": "testing",
+      "slug": "pytest-fixtures",
+      "language": "Python",
+      "framework": "pytest",
+      "difficulty": "Beginner",
+      "description": "`conftest.py` with tmp-dir fixtures, env monkeypatching and an example parametrized test for a slugify function.",
+      "files": [
+        "conftest.py",
+        "test_example.py"
+      ],
+      "dependencies": [
+        "pytest - https://pytest.org - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/testing/pytest-fixtures"
+    },
+    {
+      "id": "CVX-TEST-003",
+      "name": "Playwright Config + E2E Example",
+      "category": "testing",
+      "slug": "playwright-config",
+      "language": "TypeScript",
+      "framework": "Playwright",
+      "difficulty": "Intermediate",
+      "description": "`playwright.config.ts` with web server auto-start, traces on retry, mobile + desktop projects, and a resilient example test using role locators.",
+      "files": [
+        "playwright.config.ts",
+        "home.spec.ts"
+      ],
+      "dependencies": [
+        "@playwright/test - https://playwright.dev - Apache-2.0"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/testing/playwright-config"
+    },
+    {
+      "id": "CVX-TS-001",
+      "name": "Result<T,E> Pattern",
+      "category": "typescript",
+      "slug": "result-pattern",
+      "language": "TypeScript",
+      "framework": "Framework-independent",
+      "difficulty": "Intermediate",
+      "description": "Rust-style `Result` type with `ok`, `err`, `map`, `mapErr`, `unwrapOr`, and `tryCatch` / `tryCatchAsync` helpers for explicit error handling.",
+      "files": [
+        "result-pattern.ts"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/typescript/result-pattern"
+    },
+    {
+      "id": "CVX-TS-002",
+      "name": "Typed Event Emitter",
+      "category": "typescript",
+      "slug": "typed-event-emitter",
+      "language": "TypeScript",
+      "framework": "Framework-independent",
+      "difficulty": "Intermediate",
+      "description": "Fully typed pub/sub: event names and payloads come from one interface, so wrong event names or payloads fail at compile time.",
+      "files": [
+        "typed-event-emitter.ts"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/typescript/typed-event-emitter"
+    },
+    {
+      "id": "CVX-TS-003",
+      "name": "Generic Pagination Helpers",
+      "category": "typescript",
+      "slug": "generic-pagination",
+      "language": "TypeScript",
+      "framework": "Framework-independent",
+      "difficulty": "Intermediate",
+      "description": "Typed offset and cursor pagination: `paginate()` for arrays, `Page<T>` response shape, and a page-range builder for UI.",
+      "files": [
+        "generic-pagination.ts"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/typescript/generic-pagination"
+    },
+    {
+      "id": "CVX-TS-004",
+      "name": "Type Guards & Utility Types",
+      "category": "typescript",
+      "slug": "type-guards-utils",
+      "language": "TypeScript",
+      "framework": "Framework-independent",
+      "difficulty": "Intermediate",
+      "description": "Reusable guards (`isString`, `isRecord`, `hasKey`, `isNonNullable`) and utility types (`DeepPartial`, `DeepReadonly`, `Prettify`, `RequireAtLeastOne`, `Brand`).",
+      "files": [
+        "type-guards-utils.ts"
+      ],
+      "dependencies": [],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/typescript/type-guards-utils"
+    },
+    {
+      "id": "CVX-TS-005",
+      "name": "Type-safe Environment Variables (Zod)",
+      "category": "typescript",
+      "slug": "typed-env",
+      "language": "TypeScript",
+      "framework": "Node / Next.js / Vite",
+      "difficulty": "Intermediate",
+      "description": "Validate `process.env` once at startup with Zod and get a fully-typed, frozen config object. Fails fast with readable errors.",
+      "files": [
+        "typed-env.ts"
+      ],
+      "dependencies": [
+        "zod@^3.23 - https://zod.dev - MIT (`npm i zod`)"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/typescript/typed-env"
+    },
+    {
+      "id": "CVX-TS-006",
+      "name": "Typed API Client with Zod Validation",
+      "category": "typescript",
+      "slug": "typed-api-client",
+      "language": "TypeScript",
+      "framework": "Browser / Node 18+",
+      "difficulty": "Advanced",
+      "description": "Fetch client where each endpoint declares a Zod response schema; responses are validated at runtime and returned as `Result`. No `any`.",
+      "files": [
+        "typed-api-client.ts"
+      ],
+      "dependencies": [
+        "zod@^3.23 - https://zod.dev - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/typescript/typed-api-client"
+    },
+    {
+      "id": "CVX-VUE-001",
+      "name": "useLocalStorage Composable",
+      "category": "vue",
+      "slug": "use-local-storage",
+      "language": "TypeScript",
+      "framework": "Vue 3 / Nuxt 3",
+      "difficulty": "Beginner",
+      "description": "Reactive ref persisted to localStorage with deep watching and cross-tab sync.",
+      "files": [
+        "use-local-storage.ts"
+      ],
+      "dependencies": [
+        "vue@^3.4 - https://vuejs.org - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/vue/use-local-storage"
+    },
+    {
+      "id": "CVX-VUE-002",
+      "name": "useDebouncedRef Composable",
+      "category": "vue",
+      "slug": "use-debounced-ref",
+      "language": "TypeScript",
+      "framework": "Vue 3",
+      "difficulty": "Beginner",
+      "description": "A ref whose debounced twin updates after a delay. Great for search boxes.",
+      "files": [
+        "use-debounced-ref.ts"
+      ],
+      "dependencies": [
+        "vue@^3.4 - https://vuejs.org - MIT"
+      ],
+      "version": "1.0.0",
+      "cdn": false,
+      "path": "snippets/vue/use-debounced-ref"
+    }
+  ]
+}
