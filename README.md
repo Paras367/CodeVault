@@ -1,6 +1,6 @@
 # CyberVex CodeVault
 
-**Build Once. Reuse Anywhere.** _(Banao ek baar, use karo har jagah.)_
+**Build Once. Reuse Anywhere.** 
 
 A hand-built library of **105 reusable snippets** for web, backend, scripting and DevOps. Each snippet is a real, self-contained implementation with its own README, dependency list, limits and security notes. Copy a file, load it from a CDN, or browse the live demos.
 
