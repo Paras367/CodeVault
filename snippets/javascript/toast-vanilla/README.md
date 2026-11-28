@@ -43,6 +43,9 @@ Yes. Pin a version tag:
 
 ```
 https://cdn.jsdelivr.net/gh/Paras367/CodeVault/snippets/javascript/toast-vanilla/toast-vanilla.css
+```
+
+```
 https://cdn.jsdelivr.net/gh/Paras367/CodeVault/snippets/javascript/toast-vanilla/toast-vanilla.js
 ```
 
