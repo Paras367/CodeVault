@@ -6,7 +6,7 @@
   "type": "module",
   "license": "MIT",
   "author": "CyberVex (Paras Dhiman)",
-  "repository": { "type": "git", "url": "git+https://github.com/USERNAME/CyberVex-CodeVault.git" },
+  "repository": { "type": "git", "url": "git+https://github.com/Paras367/CodeVault.git" },
   "scripts": {
     "catalog": "python3 tools/build-catalog.py",
     "validate": "python3 tools/validate-snippets.py && node tools/validate-snippets.js",
