@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-accent="kesari">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Component demos | CyberVex CodeVault</title>
+<link rel="stylesheet" href="../demo.css">
+<link rel="stylesheet" href="../../snippets/css/design-tokens-theme/design-tokens-theme.css">
+<link rel="stylesheet" href="../../snippets/css/neon-glow-button/neon-glow-button.css">
+<link rel="stylesheet" href="../../snippets/javascript/toast-vanilla/toast-vanilla.css">
+<style>.cvx-field-error{color:#ff6b6b;font-size:.82rem;margin:.25rem 0 .6rem}input[aria-invalid=true]{border-color:#ff6b6b}form label{display:block;margin:.5rem 0 .2rem}</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><a class="brand" href="../index.html">CyberVex <b>CodeVault</b></a><nav class="nav"><a href="../index.html">Catalog</a><a href="../css/index.html">CSS</a><a href="../animations/index.html">Animations</a><a href="index.html" aria-current="page">Components</a></nav></header>
+  <h1>Interactive components</h1>
+  <p class="sub">Toasts, a Web Component modal, a copy-code element, a form validator and keyboard shortcuts. Serve over HTTP for ES modules.</p>
+  <section class="panel"><h2>Toasts <small>CVX-JS-011</small></h2><div class="stage row"><button class="cvx-btn" id="t1">Success</button><button class="cvx-btn cvx-btn--ghost" id="t2">Error</button><button class="cvx-btn cvx-btn--ghost" id="t3">Info</button></div></section>
+  <section class="panel"><h2>&lt;cvx-modal&gt; <small>CVX-HTML-001</small></h2><div class="stage"><button class="cvx-btn" id="om">Open modal</button></div><cvx-modal id="m" heading="Namaste!"><p>Native dialog inside Shadow DOM. Press Escape or click the backdrop.</p></cvx-modal></section>
+  <section class="panel"><h2>&lt;cvx-code&gt; <small>CVX-HTML-002</small></h2><cvx-code lang="js">// debounce a search box by 300 ms
+const onType = debounce(search, 300);</cvx-code></section>
+  <section class="panel"><h2>Form validator <small>CVX-JS-010</small></h2>
+    <form id="f" novalidate><label for="email">Email</label><input id="email" name="email" type="email"><label for="phone">Indian mobile</label><input id="phone" name="phone" type="text"><label for="pw">Password (8+)</label><input id="pw" name="password" type="password"><label for="pw2">Confirm</label><input id="pw2" name="confirm" type="password"><p><button class="cvx-btn" type="submit">Validate</button></p></form></section>
+  <section class="panel"><h2>Keyboard shortcuts <small>CVX-JS-004</small></h2><div class="stage">Press <kbd>Ctrl/Cmd + K</kbd> or the sequence <kbd>g</kbd> then <kbd>h</kbd>.</div></section>
+  <footer>Back to <a href="../index.html">catalog</a></footer>
+</div>
+<script type="module">
+import { toast } from '../../snippets/javascript/toast-vanilla/toast-vanilla.js';
+import { validateForm } from '../../snippets/javascript/form-validator/form-validator.js';
+import { Shortcuts } from '../../snippets/javascript/keyboard-shortcuts/keyboard-shortcuts.js';
+import '../../snippets/html/cvx-modal-element/cvx-modal-element.js';
+import '../../snippets/html/cvx-copy-code-element/cvx-copy-code-element.js';
+document.getElementById('t1').onclick = () => toast.success('Saved successfully');
+document.getElementById('t2').onclick = () => toast.error('Something went wrong', { duration: 5000 });
+document.getElementById('t3').onclick = () => toast.info('Just so you know');
+document.getElementById('om').onclick = () => (document.getElementById('m').open = true);
+const f = document.getElementById('f');
+f.addEventListener('submit', e => {
+  e.preventDefault();
+  const { ok } = validateForm(f, { email: ['required', 'email'], phone: ['phoneIN'], password: ['required', ['minLength', 8]], confirm: [['match', 'password']] });
+  if (ok) toast.success('All good!');
+});
+const sc = new Shortcuts();
+sc.on('mod+k', () => toast.info('Command palette would open here'), { allowInInput: true });
+sc.on('g h', () => toast.info('Go home (sequence works)'));
+</script>
+</body>
+</html>

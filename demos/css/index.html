@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" data-accent="kesari" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CSS demos | CyberVex CodeVault</title>
+<link rel="stylesheet" href="../demo.css">
+<link rel="stylesheet" href="../../snippets/css/design-tokens-theme/design-tokens-theme.css">
+<link rel="stylesheet" href="../../snippets/css/glass-panel/glass-panel.css">
+<link rel="stylesheet" href="../../snippets/css/animated-border/animated-border.css">
+<link rel="stylesheet" href="../../snippets/css/neon-glow-button/neon-glow-button.css">
+<link rel="stylesheet" href="../../snippets/css/fluid-typography/fluid-typography.css">
+<link rel="stylesheet" href="../../snippets/css/skeleton-loader/skeleton-loader.css">
+<link rel="stylesheet" href="../../snippets/css/tilt-card-3d/tilt-card-3d.css">
+<link rel="stylesheet" href="../../snippets/css/css-tooltip/css-tooltip.css">
+<link rel="stylesheet" href="../../snippets/css/custom-scrollbar/custom-scrollbar.css">
+<link rel="stylesheet" href="../../snippets/css/container-query-cards/container-query-cards.css">
+<link rel="stylesheet" href="../../snippets/css/grid-utilities/grid-utilities.css">
+<style>body{background-color:#0a0c12}.bgfx{background:radial-gradient(circle at 20% 20%,#ff9933 0,transparent 40%),radial-gradient(circle at 80% 70%,#7c8cff 0,transparent 45%),#0a0c12;border-radius:12px;padding:2rem}</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><a class="brand" href="../index.html">CyberVex <b>CodeVault</b></a><nav class="nav"><a href="../index.html">Catalog</a><a href="index.html" aria-current="page">CSS</a><a href="../animations/index.html">Animations</a><a href="../components/index.html">Components</a></nav></header>
+  <h1 class="cvx-text-3xl">CSS systems</h1>
+  <p class="sub">Live previews of the <code>cvx-</code> namespaced CSS snippets.</p>
+  <section class="panel"><h2>Glass panel <small>CVX-CSS-002</small></h2><div class="bgfx"><div class="cvx-glass"><strong>Frosted glass</strong><p>Backdrop blur with a safe fallback.</p></div></div></section>
+  <section class="panel"><h2>Animated border <small>CVX-CSS-003</small></h2><div class="stage"><div class="cvx-anim-border"><div class="cvx-anim-border__inner">Rotating conic gradient</div></div></div></section>
+  <section class="panel"><h2>Buttons <small>CVX-CSS-004</small></h2><div class="stage row"><button class="cvx-btn">Solid</button><button class="cvx-btn cvx-btn--ghost">Ghost</button><button class="cvx-btn cvx-btn--glow">Glow</button><button class="cvx-btn" disabled>Disabled</button></div></section>
+  <section class="panel"><h2>Fluid type <small>CVX-CSS-005</small></h2><div class="stage"><div class="cvx-text-5xl cvx-balance">Resize me</div><p class="cvx-text-base">Body copy scales smoothly with the viewport.</p></div></section>
+  <section class="panel"><h2>Skeleton <small>CVX-CSS-006</small></h2><div class="stage" aria-busy="true"><div class="row"><div class="cvx-skel cvx-skel--circle" style="width:48px;height:48px"></div><div style="flex:1"><div class="cvx-skel cvx-skel--line"></div><div class="cvx-skel cvx-skel--line" style="width:60%"></div></div></div></div></section>
+  <section class="panel"><h2>3D tilt card <small>CVX-CSS-007</small></h2><div class="stage"><div class="cvx-tilt"><div class="cvx-tilt__in">Hover and move your pointer</div></div></div></section>
+  <section class="panel"><h2>Tooltips <small>CVX-CSS-008</small></h2><div class="stage row"><button class="cvx-btn cvx-btn--ghost cvx-tip" data-tip="Top tip">Top</button><button class="cvx-btn cvx-btn--ghost cvx-tip" data-tip="Bottom tip" data-pos="bottom">Bottom</button><button class="cvx-btn cvx-btn--ghost cvx-tip" data-tip="Right tip" data-pos="right">Right</button></div></section>
+  <section class="panel"><h2>Scrollbar <small>CVX-CSS-009</small></h2><div class="stage cvx-scroll" style="max-height:110px;overflow:auto"><p>Scroll me.<br>Line 2<br>Line 3<br>Line 4<br>Line 5<br>Line 6<br>Line 7<br>Line 8</p></div></section>
+  <section class="panel"><h2>Container-query card <small>CVX-CSS-010</small></h2><p class="note">Drag the resize handle: layout reacts to container width.</p><div style="resize:horizontal;overflow:auto;max-width:100%;min-width:260px;width:620px"><div class="cvx-cq"><article class="cvx-cq-card"><div class="cvx-cq-card__media"></div><div class="cvx-cq-card__body"><h3>Responsive card</h3><p>Stacks when narrow, goes horizontal when wide.</p></div></article></div></div></section>
+  <section class="panel"><h2>Auto grid <small>CVX-CSS-012</small></h2><div class="cvx-grid" style="--cvx-min:140px"><div class="stage">1</div><div class="stage">2</div><div class="stage">3</div><div class="stage">4</div></div></section>
+  <footer>Back to <a href="../index.html">catalog</a></footer>
+</div>
+<script src="../../snippets/css/tilt-card-3d/tilt-card-3d.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+/* CyberVex CodeVault demo shell (dark developer theme) */
+:root{--bg:#0a0c12;--surface:#121622;--text:#e8ebf5;--muted:#8b92a8;--border:#232a3b;--accent:#ff9933;--accent2:#7c8cff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;
+  background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:36px 36px}
+a{color:var(--accent2)}
+.wrap{width:min(100% - 2rem,1120px);margin-inline:auto}
+.top{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:1.2rem 0}
+.brand{font:800 1.2rem ui-monospace,monospace;letter-spacing:-.02em;color:var(--text);text-decoration:none}
+.brand b{color:var(--accent)}
+.nav a{margin-left:1rem;text-decoration:none;color:var(--muted)}.nav a:hover,.nav a[aria-current]{color:var(--text)}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.1;margin:.5rem 0}
+.sub{color:var(--muted);max-width:60ch}
+.panel{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem;margin:1rem 0}
+.panel h2{margin:.1rem 0 .75rem;font-size:1.05rem}
+.panel small{color:var(--muted)}
+.row{display:flex;gap:.75rem;flex-wrap:wrap;align-items:center}
+.stage{background:#0d1019;border:1px dashed var(--border);border-radius:10px;padding:1.25rem;min-height:90px}
+input[type=search],input[type=text],input[type=email],input[type=password]{width:100%;background:#0d1019;color:var(--text);border:1px solid var(--border);border-radius:10px;padding:.7rem .9rem;font:inherit}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap;margin:.75rem 0}
+.chip{background:#0d1019;color:var(--muted);border:1px solid var(--border);border-radius:99px;padding:.25rem .7rem;font-size:.82rem;cursor:pointer}
+.chip[aria-pressed=true]{color:#1a0f00;background:var(--accent);border-color:var(--accent)}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
+.card{display:flex;flex-direction:column;gap:.4rem}
+.card h3{margin:0;font-size:1rem}.card p{margin:0;color:var(--muted);font-size:.9rem;flex:1}
+.meta{font:.72rem ui-monospace,monospace;color:var(--muted)}
+button.small,a.small{background:#1a2030;color:var(--text);border:1px solid #2a3042;border-radius:8px;padding:.35rem .7rem;font-size:.82rem;cursor:pointer;text-decoration:none}
+button.small:hover,a.small:hover{border-color:var(--accent)}
+.count{color:var(--muted);font-size:.9rem}
+.note{color:var(--muted);font-size:.85rem}
+footer{color:var(--muted);text-align:center;padding:2.5rem 0;font-size:.9rem}

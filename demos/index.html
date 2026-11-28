@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CyberVex CodeVault | Build Once. Reuse Anywhere.</title>
+<meta name="description" content="Searchable catalog of reusable code snippets.">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="index.html">CyberVex <b>CodeVault</b></a>
+    <nav class="nav" aria-label="Demos"><a href="index.html" aria-current="page">Catalog</a><a href="css/index.html">CSS</a><a href="animations/index.html">Animations</a><a href="components/index.html">Components</a></nav>
+  </header>
+  <main>
+    <h1>Build Once. Reuse Anywhere.</h1>
+    <p class="sub">Search the full library. Every entry links to its source folder and README. Copy buttons fetch the file, so serve this folder over HTTP (<code>python3 -m http.server</code>) or use GitHub Pages.</p>
+    <div class="panel">
+      <label for="q" class="note">Search by name, language, framework or ID</label>
+      <input id="q" type="search" placeholder="e.g. debounce, react, python, CVX-SEC" autocomplete="off">
+      <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+      <div class="count" id="count" aria-live="polite"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </main>
+  <footer>Made with chai in India. MIT licensed.</footer>
+</div>
+<script src="catalog-data.js"></script>
+<script>
+(() => {
+  const data = window.CVX_CATALOG || [];
+  const q = document.getElementById('q'), grid = document.getElementById('grid'), chips = document.getElementById('chips'), count = document.getElementById('count');
+  let active = 'all';
+  const cats = ['all', ...new Set(data.map(d => d.category))];
+  cats.forEach(c => {
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.textContent = c; b.setAttribute('aria-pressed', c === active);
+    b.addEventListener('click', () => { active = c; [...chips.children].forEach(x => x.setAttribute('aria-pressed', x.textContent === c)); render(); });
+    chips.appendChild(b);
+  });
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
+  function card(d) {
+    const c = el('article', 'panel card');
+    c.append(el('div', 'meta', `${d.id} \u00b7 ${d.category} \u00b7 ${d.difficulty}`), el('h3', '', d.name), el('p', '', d.description), el('div', 'meta', `${d.language} \u00b7 ${d.framework}`));
+    const row = el('div', 'row');
+    const src = el('a', 'small', 'README'); src.href = `../${d.path}/README.md`; src.target = '_blank'; src.rel = 'noopener';
+    const copy = el('button', 'small', 'Copy ' + d.files[0]); copy.type = 'button';
+    copy.addEventListener('click', async () => {
+      try {
+        const txt = await (await fetch(`../${d.path}/${d.files[0]}`)).text();
+        await navigator.clipboard.writeText(txt); copy.textContent = 'Copied!';
+      } catch { copy.textContent = 'Serve over HTTP to copy'; }
+      setTimeout(() => (copy.textContent = 'Copy ' + d.files[0]), 1600);
+    });
+    row.append(src, copy); c.append(row); return c;
+  }
+  function render() {
+    const s = q.value.trim().toLowerCase();
+    const list = data.filter(d => (active === 'all' || d.category === active) && (!s || `${d.id} ${d.name} ${d.language} ${d.framework} ${d.description}`.toLowerCase().includes(s)));
+    grid.replaceChildren(...list.map(card)); count.textContent = `${list.length} of ${data.length} snippets`;
+  }
+  q.addEventListener('input', render); render();
+})();
+</script>
+</body>
+</html>

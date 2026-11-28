@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-accent="kesari">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Animation demos | CyberVex CodeVault</title>
+<link rel="stylesheet" href="../demo.css">
+<link rel="stylesheet" href="../../snippets/css/design-tokens-theme/design-tokens-theme.css">
+<link rel="stylesheet" href="../../snippets/css/neon-glow-button/neon-glow-button.css">
+<link rel="stylesheet" href="../../snippets/javascript/scroll-reveal/scroll-reveal.css">
+<link rel="stylesheet" href="../../snippets/animation/scroll-progress/scroll-progress.css">
+<style>canvas{width:100%;height:260px;display:block;background:#0d1019;border-radius:10px}.big{font:800 clamp(1.4rem,4vw,2.2rem)}</style>
+</head>
+<body>
+<div class="cvx-progress" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="top"><a class="brand" href="../index.html">CyberVex <b>CodeVault</b></a><nav class="nav"><a href="../index.html">Catalog</a><a href="../css/index.html">CSS</a><a href="index.html" aria-current="page">Animations</a><a href="../components/index.html">Components</a></nav></header>
+  <h1>Animation &amp; creative</h1>
+  <p class="sub">Particles, typewriter, magnetic hover and scroll reveal. All respect <code>prefers-reduced-motion</code>.</p>
+  <section class="panel"><h2>Particle network <small>CVX-ANIM-001</small></h2><canvas id="cv" aria-label="Interactive particle network"></canvas></section>
+  <section class="panel"><h2>Typewriter <small>CVX-ANIM-002</small></h2><div class="stage big">I am a <span id="tw"></span><span aria-hidden="true">|</span></div></section>
+  <section class="panel"><h2>Magnetic buttons <small>CVX-ANIM-003</small></h2><div class="stage row" style="padding:2.5rem"><button class="cvx-btn cvx-btn--glow mag">Pull me</button><button class="cvx-btn cvx-btn--ghost mag">And me</button></div></section>
+  <section class="panel"><h2>Scroll reveal <small>CVX-JS-002</small></h2><div class="stage"><p data-cvx-reveal="up">Reveal from below</p><p data-cvx-reveal="left" data-cvx-delay="120">Slide from left</p><p data-cvx-reveal="zoom" data-cvx-delay="240">Zoom in</p></div></section>
+  <div style="height:40vh"></div>
+  <footer>Back to <a href="../index.html">catalog</a></footer>
+</div>
+<script src="../../snippets/animation/scroll-progress/scroll-progress.js" defer></script>
+<script type="module">
+import { particleNetwork } from '../../snippets/animation/particle-canvas/particle-canvas.js';
+import { typewriter } from '../../snippets/animation/typewriter/typewriter.js';
+import { magnetic } from '../../snippets/animation/magnetic-button/magnetic-button.js';
+import { initReveal } from '../../snippets/javascript/scroll-reveal/scroll-reveal.js';
+particleNetwork(document.getElementById('cv'), { count: 70, color: '255,153,51' });
+typewriter(document.getElementById('tw'), ['developer', 'designer', 'chai lover', 'builder']);
+document.querySelectorAll('.mag').forEach(b => magnetic(b));
+initReveal();
+</script>
+</body>
+</html>

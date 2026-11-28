@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-accent="kesari">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vanilla example | CyberVex CodeVault</title>
+<link rel="stylesheet" href="../../snippets/css/design-tokens-theme/design-tokens-theme.css">
+<link rel="stylesheet" href="../../snippets/css/reduced-motion-base/reduced-motion-base.css">
+<link rel="stylesheet" href="../../snippets/css/neon-glow-button/neon-glow-button.css">
+<link rel="stylesheet" href="../../snippets/css/glass-panel/glass-panel.css">
+<link rel="stylesheet" href="../../snippets/javascript/toast-vanilla/toast-vanilla.css">
+<style>body{margin:0;min-height:100dvh;display:grid;place-items:center;background:linear-gradient(135deg,#1a0f00,#0b0d14)}</style>
+</head>
+<body>
+<main class="cvx-glass" style="max-width:420px;text-align:center">
+  <h1>Namaste!</h1>
+  <p>A tiny page assembled from three CodeVault snippets.</p>
+  <button class="cvx-btn cvx-btn--glow" id="go">Say hello</button>
+</main>
+<script type="module">
+import { toast } from '../../snippets/javascript/toast-vanilla/toast-vanilla.js';
+import { copyText } from '../../snippets/javascript/clipboard-manager/clipboard-manager.js';
+document.getElementById('go').addEventListener('click', async () => {
+  const ok = await copyText('Namaste from CyberVex CodeVault');
+  toast[ok ? 'success' : 'warn'](ok ? 'Greeting copied to clipboard' : 'Clipboard unavailable');
+});
+</script>
+</body>
+</html>
