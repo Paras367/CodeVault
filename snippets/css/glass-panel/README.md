@@ -41,7 +41,7 @@ None known beyond the notes in the source.
 Yes. Pin a version tag:
 
 ```
-https://cdn.jsdelivr.net/gh/USERNAME/REPOSITORY@1.0.0/snippets/css/glass-panel/glass-panel.css
+https://cdn.jsdelivr.net/gh/Paras367/CodeVault/snippets/css/glass-panel/glass-panel.css
 ```
 
 ## Copy / paste
