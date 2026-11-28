@@ -3,11 +3,11 @@
 There is no installer. Pick your path:
 
 - **Copy/paste**: open the file on GitHub, copy, paste into your project.
-- **Clone**: `git clone https://github.com/USERNAME/CyberVex-CodeVault.git`
-- **Download release**: grab `CyberVex-CodeVault-v1.0.0.zip` from your Releases page.
+- **Clone**: `git clone https://github.com/Paras367/CodeVault.git`
+- **Download release**: grab `CyberVex-CodeVault-v1.0.0.zip` from your Releases page. -Not Ready Yet
 - **CDN** (browser CSS/JS only): see [cdn-guide.md](cdn-guide.md).
 
-Replace `USERNAME` / `REPOSITORY` placeholders with your GitHub account and repository name.
+
 
 ## Dev tooling for this repo (optional)
 ```bash
