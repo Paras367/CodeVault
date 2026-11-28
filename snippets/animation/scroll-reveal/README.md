@@ -16,7 +16,7 @@ O(n^2) link checks: keep `count` under ~150.
 Yes. Pin a version tag:
 
 ```
-https://cdn.jsdelivr.net/gh/Paras367/CodeVault/snippets/animation/particle-canvas/scroll-reveal.js
+https://cdn.jsdelivr.net/gh/Paras367/CodeVault/snippets/animation/scroll-reveal/scroll-reveal.js
 ```
 
 ## Copy / paste
