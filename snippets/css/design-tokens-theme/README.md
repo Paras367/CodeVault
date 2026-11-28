@@ -42,7 +42,7 @@ None known beyond the notes in the source.
 Yes. Pin a version tag:
 
 ```
-https://cdn.jsdelivr.net/gh/Paras/CodeVault/snippets/css/design-tokens-theme/design-tokens-theme.css
+https://cdn.jsdelivr.net/gh/Paras367/CodeVault/snippets/css/design-tokens-theme/design-tokens-theme.css
 ```
 
 ## Copy / paste
