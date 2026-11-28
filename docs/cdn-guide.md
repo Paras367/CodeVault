@@ -3,9 +3,9 @@
 Replace `USERNAME`, `REPOSITORY` and `VERSION` (a Git tag such as `1.0.0`). **Always pin a tag in production**, never `@main`.
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/USERNAME/REPOSITORY@1.0.0/snippets/css/glass-panel/glass-panel.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Paras367/CodeVault/snippets/css/glass-panel/glass-panel.css">
 <script type="module">
-  import { toast } from 'https://cdn.jsdelivr.net/gh/USERNAME/REPOSITORY@1.0.0/snippets/javascript/toast-vanilla/toast-vanilla.js';
+  import { toast } from 'https://cdn.jsdelivr.net/gh/Paras367/CodeVault/snippets/javascript/toast-vanilla/toast-vanilla.js';
 </script>
 ```
 
