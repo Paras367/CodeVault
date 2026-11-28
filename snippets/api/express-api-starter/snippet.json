@@ -1,0 +1,22 @@
+{
+  "id": "CVX-API-002",
+  "name": "Express API Skeleton (Helmet, CORS, validation)",
+  "category": "api",
+  "slug": "express-api-starter",
+  "language": "JavaScript",
+  "framework": "Express 4/5 (ESM)",
+  "difficulty": "Intermediate",
+  "description": "Minimal Express server wiring Helmet, restricted CORS, JSON body limit, Zod validation middleware and 404/error handlers.",
+  "files": [
+    "express-api-starter.js"
+  ],
+  "dependencies": [
+    "express - https://expressjs.com - MIT",
+    "helmet - https://helmetjs.github.io - MIT",
+    "cors - https://github.com/expressjs/cors - MIT",
+    "zod - https://zod.dev - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/api/express-api-starter"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "CVX-TS-003",
+  "name": "Generic Pagination Helpers",
+  "category": "typescript",
+  "slug": "generic-pagination",
+  "language": "TypeScript",
+  "framework": "Framework-independent",
+  "difficulty": "Intermediate",
+  "description": "Typed offset and cursor pagination: `paginate()` for arrays, `Page<T>` response shape, and a page-range builder for UI.",
+  "files": [
+    "generic-pagination.ts"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/typescript/generic-pagination"
+}

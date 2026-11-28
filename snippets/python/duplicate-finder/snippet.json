@@ -1,0 +1,17 @@
+{
+  "id": "CVX-PY-002",
+  "name": "Duplicate File Finder (hash-based)",
+  "category": "python",
+  "slug": "duplicate-finder",
+  "language": "Python",
+  "framework": "Python 3.10+ (stdlib only)",
+  "difficulty": "Intermediate",
+  "description": "Finds duplicate files by size first, then SHA-256 of chunks. Read-only: reports duplicates, never deletes.",
+  "files": [
+    "duplicate-finder.py"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/python/duplicate-finder"
+}

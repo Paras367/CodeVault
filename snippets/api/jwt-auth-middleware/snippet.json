@@ -1,0 +1,19 @@
+{
+  "id": "CVX-API-003",
+  "name": "JWT Auth Middleware (jose)",
+  "category": "api",
+  "slug": "jwt-auth-middleware",
+  "language": "JavaScript",
+  "framework": "Node.js 18+ / Express (ESM)",
+  "difficulty": "Advanced",
+  "description": "Verifies Bearer JWTs with `jose` (algorithm pinned, issuer/audience checked) and exposes `requireAuth` + `requireRole`.",
+  "files": [
+    "jwt-auth-middleware.js"
+  ],
+  "dependencies": [
+    "jose@^5 - https://github.com/panva/jose - MIT (`npm i jose`)"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/api/jwt-auth-middleware"
+}

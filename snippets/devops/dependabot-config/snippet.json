@@ -1,0 +1,17 @@
+{
+  "id": "CVX-DEVOPS-002",
+  "name": "Dependabot Config (npm, pip, actions, docker)",
+  "category": "devops",
+  "slug": "dependabot-config",
+  "language": "YAML",
+  "framework": "GitHub",
+  "difficulty": "Beginner",
+  "description": "Weekly grouped dependency updates for npm, pip, GitHub Actions and Docker.",
+  "files": [
+    "dependabot.yml"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/devops/dependabot-config"
+}

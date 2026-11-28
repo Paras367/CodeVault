@@ -1,0 +1,20 @@
+{
+  "id": "CVX-PY-008",
+  "name": "Typer CLI Template",
+  "category": "python",
+  "slug": "typer-cli-template",
+  "language": "Python",
+  "framework": "Python 3.10+ + Typer + Rich",
+  "difficulty": "Intermediate",
+  "description": "CLI skeleton with subcommands, options, progress bar, pretty tables and clean exit codes.",
+  "files": [
+    "typer-cli-template.py"
+  ],
+  "dependencies": [
+    "typer>=0.12 - https://typer.tiangolo.com - MIT",
+    "rich>=13 - https://rich.readthedocs.io - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/python/typer-cli-template"
+}

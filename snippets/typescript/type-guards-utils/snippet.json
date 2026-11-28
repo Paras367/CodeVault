@@ -1,0 +1,17 @@
+{
+  "id": "CVX-TS-004",
+  "name": "Type Guards & Utility Types",
+  "category": "typescript",
+  "slug": "type-guards-utils",
+  "language": "TypeScript",
+  "framework": "Framework-independent",
+  "difficulty": "Intermediate",
+  "description": "Reusable guards (`isString`, `isRecord`, `hasKey`, `isNonNullable`) and utility types (`DeepPartial`, `DeepReadonly`, `Prettify`, `RequireAtLeastOne`, `Brand`).",
+  "files": [
+    "type-guards-utils.ts"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/typescript/type-guards-utils"
+}

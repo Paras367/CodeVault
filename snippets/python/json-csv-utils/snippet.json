@@ -1,0 +1,17 @@
+{
+  "id": "CVX-PY-006",
+  "name": "JSON & CSV Utilities",
+  "category": "python",
+  "slug": "json-csv-utils",
+  "language": "Python",
+  "framework": "Python 3.10+ (stdlib only)",
+  "difficulty": "Beginner",
+  "description": "Atomic JSON writes (temp file + rename), safe JSON reads with default, CSV <-> list-of-dicts helpers with UTF-8-sig for Excel.",
+  "files": [
+    "json_csv_utils.py"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/python/json-csv-utils"
+}

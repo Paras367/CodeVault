@@ -1,0 +1,19 @@
+{
+  "id": "CVX-TS-005",
+  "name": "Type-safe Environment Variables (Zod)",
+  "category": "typescript",
+  "slug": "typed-env",
+  "language": "TypeScript",
+  "framework": "Node / Next.js / Vite",
+  "difficulty": "Intermediate",
+  "description": "Validate `process.env` once at startup with Zod and get a fully-typed, frozen config object. Fails fast with readable errors.",
+  "files": [
+    "typed-env.ts"
+  ],
+  "dependencies": [
+    "zod@^3.23 - https://zod.dev - MIT (`npm i zod`)"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/typescript/typed-env"
+}

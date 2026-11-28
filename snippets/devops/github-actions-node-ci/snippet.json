@@ -1,0 +1,19 @@
+{
+  "id": "CVX-DEVOPS-001",
+  "name": "GitHub Actions: Node CI",
+  "category": "devops",
+  "slug": "github-actions-node-ci",
+  "language": "YAML",
+  "framework": "GitHub Actions",
+  "difficulty": "Beginner",
+  "description": "CI workflow: checkout, Node matrix (20/22), cached `npm ci`, lint, test, build. Least-privilege permissions and concurrency cancel.",
+  "files": [
+    "node-ci.yml"
+  ],
+  "dependencies": [
+    "GitHub Actions - https://docs.github.com/actions"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/devops/github-actions-node-ci"
+}

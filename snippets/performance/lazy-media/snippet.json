@@ -1,0 +1,17 @@
+{
+  "id": "CVX-PERF-001",
+  "name": "Lazy Loading for Images & Iframes",
+  "category": "performance",
+  "slug": "lazy-media",
+  "language": "JavaScript",
+  "framework": "ES module",
+  "difficulty": "Beginner",
+  "description": "IntersectionObserver lazy-loader for `data-src`/`data-srcset` with a native `loading=lazy` fast path and blur-up class.",
+  "files": [
+    "lazy-media.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/performance/lazy-media"
+}

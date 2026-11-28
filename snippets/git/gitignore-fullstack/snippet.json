@@ -1,0 +1,17 @@
+{
+  "id": "CVX-GIT-001",
+  "name": "Full-stack .gitignore",
+  "category": "git",
+  "slug": "gitignore-fullstack",
+  "language": "Gitignore",
+  "framework": "Git",
+  "difficulty": "Beginner",
+  "description": "Ignore rules for Node, Python, env files, build output, editors and OS junk.",
+  "files": [
+    "gitignore-fullstack.gitignore"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/git/gitignore-fullstack"
+}

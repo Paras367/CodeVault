@@ -1,0 +1,17 @@
+{
+  "id": "CVX-TS-002",
+  "name": "Typed Event Emitter",
+  "category": "typescript",
+  "slug": "typed-event-emitter",
+  "language": "TypeScript",
+  "framework": "Framework-independent",
+  "difficulty": "Intermediate",
+  "description": "Fully typed pub/sub: event names and payloads come from one interface, so wrong event names or payloads fail at compile time.",
+  "files": [
+    "typed-event-emitter.ts"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/typescript/typed-event-emitter"
+}

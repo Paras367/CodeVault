@@ -1,0 +1,19 @@
+{
+  "id": "CVX-PY-004",
+  "name": "HTTP Client with Retry (httpx)",
+  "category": "python",
+  "slug": "http-retry",
+  "language": "Python",
+  "framework": "Python 3.10+ + httpx",
+  "difficulty": "Intermediate",
+  "description": "Sync helper around httpx with timeouts, exponential backoff + jitter, honours `Retry-After`, retries only safe conditions.",
+  "files": [
+    "http_retry.py"
+  ],
+  "dependencies": [
+    "httpx>=0.27,<1 - https://www.python-httpx.org - BSD-3 (`pip install httpx`)"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/python/http-retry"
+}

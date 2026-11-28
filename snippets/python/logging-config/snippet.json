@@ -1,0 +1,17 @@
+{
+  "id": "CVX-PY-003",
+  "name": "Logging Config (console + rotating file + JSON)",
+  "category": "python",
+  "slug": "logging-config",
+  "language": "Python",
+  "framework": "Python 3.10+ (stdlib only)",
+  "difficulty": "Beginner",
+  "description": "`setup_logging()` with coloured console, size-rotating file handler and optional JSON formatter.",
+  "files": [
+    "logging_config.py"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/python/logging-config"
+}

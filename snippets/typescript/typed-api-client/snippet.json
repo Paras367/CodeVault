@@ -1,0 +1,19 @@
+{
+  "id": "CVX-TS-006",
+  "name": "Typed API Client with Zod Validation",
+  "category": "typescript",
+  "slug": "typed-api-client",
+  "language": "TypeScript",
+  "framework": "Browser / Node 18+",
+  "difficulty": "Advanced",
+  "description": "Fetch client where each endpoint declares a Zod response schema; responses are validated at runtime and returned as `Result`. No `any`.",
+  "files": [
+    "typed-api-client.ts"
+  ],
+  "dependencies": [
+    "zod@^3.23 - https://zod.dev - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/typescript/typed-api-client"
+}

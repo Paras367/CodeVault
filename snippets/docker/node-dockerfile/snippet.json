@@ -1,0 +1,18 @@
+{
+  "id": "CVX-DEVOPS-003",
+  "name": "Node.js Multi-stage Dockerfile",
+  "category": "docker",
+  "slug": "node-dockerfile",
+  "language": "Dockerfile",
+  "framework": "Docker",
+  "difficulty": "Intermediate",
+  "description": "Small, non-root production image: deps layer cached, prod-only node_modules, healthcheck, `tini`-style signal handling via `--init` guidance.",
+  "files": [
+    "Dockerfile",
+    ".dockerignore"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/docker/node-dockerfile"
+}

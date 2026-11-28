@@ -1,0 +1,19 @@
+{
+  "id": "CVX-GIT-002",
+  "name": "Issue & Pull Request Templates",
+  "category": "git",
+  "slug": "github-templates",
+  "language": "Markdown/YAML",
+  "framework": "GitHub",
+  "difficulty": "Beginner",
+  "description": "Bug report issue form, feature request form and a PR checklist.",
+  "files": [
+    "bug_report.yml",
+    "feature_request.yml",
+    "PULL_REQUEST_TEMPLATE.md"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/git/github-templates"
+}

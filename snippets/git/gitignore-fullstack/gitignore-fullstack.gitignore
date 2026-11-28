@@ -1,0 +1,23 @@
+# CVX-GIT-001
+node_modules/
+dist/
+build/
+.next/
+.svelte-kit/
+.nuxt/
+.output/
+coverage/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.zip

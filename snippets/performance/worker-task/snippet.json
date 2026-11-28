@@ -1,0 +1,17 @@
+{
+  "id": "CVX-PERF-003",
+  "name": "Inline Web Worker Task Runner",
+  "category": "performance",
+  "slug": "worker-task",
+  "language": "JavaScript",
+  "framework": "ES module (browser)",
+  "difficulty": "Intermediate",
+  "description": "Run a pure function in a Web Worker created from a Blob, returning a Promise. Terminates the worker on completion.",
+  "files": [
+    "worker-task.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/performance/worker-task"
+}

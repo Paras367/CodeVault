@@ -1,0 +1,21 @@
+{
+  "id": "CVX-API-001",
+  "name": "FastAPI App with Errors, CORS & Health",
+  "category": "api",
+  "slug": "fastapi-starter",
+  "language": "Python",
+  "framework": "FastAPI",
+  "difficulty": "Intermediate",
+  "description": "Production-minded FastAPI skeleton: typed settings, strict CORS from env, request-id middleware, consistent error JSON, `/healthz`, paginated list endpoint.",
+  "files": [
+    "fastapi_starter.py"
+  ],
+  "dependencies": [
+    "fastapi>=0.110 - https://fastapi.tiangolo.com - MIT",
+    "uvicorn>=0.29 - https://www.uvicorn.org - BSD-3",
+    "pydantic>=2.6 / pydantic-settings>=2.2 - https://docs.pydantic.dev - MIT"
+  ],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/api/fastapi-starter"
+}

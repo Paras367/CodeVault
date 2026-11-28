@@ -1,0 +1,17 @@
+{
+  "id": "CVX-PY-005",
+  "name": "Safe Subprocess Runner",
+  "category": "python",
+  "slug": "safe-subprocess",
+  "language": "Python",
+  "framework": "Python 3.10+ (stdlib only)",
+  "difficulty": "Intermediate",
+  "description": "Runs commands as an argument list (never `shell=True`), with timeout, captured output and a typed result.",
+  "files": [
+    "safe_subprocess.py"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/python/safe-subprocess"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "CVX-PY-007",
+  "name": "Async Concurrency Pool (asyncio)",
+  "category": "python",
+  "slug": "async-pool",
+  "language": "Python",
+  "framework": "Python 3.10+ (stdlib only)",
+  "difficulty": "Intermediate",
+  "description": "Run coroutines with a concurrency limit and collect results/errors in order; includes `retry_async` with backoff.",
+  "files": [
+    "async_pool.py"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/python/async-pool"
+}

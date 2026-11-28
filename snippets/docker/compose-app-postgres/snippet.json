@@ -1,0 +1,18 @@
+{
+  "id": "CVX-DEVOPS-004",
+  "name": "Docker Compose: App + Postgres + Healthcheck",
+  "category": "docker",
+  "slug": "compose-app-postgres",
+  "language": "YAML",
+  "framework": "Docker Compose",
+  "difficulty": "Intermediate",
+  "description": "Local dev stack: app waits for a healthy Postgres, named volume for data, env from `.env`.",
+  "files": [
+    "docker-compose.yml",
+    ".env.example"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/docker/compose-app-postgres"
+}

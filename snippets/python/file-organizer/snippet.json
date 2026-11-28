@@ -1,0 +1,17 @@
+{
+  "id": "CVX-PY-001",
+  "name": "File Organizer CLI",
+  "category": "python",
+  "slug": "file-organizer",
+  "language": "Python",
+  "framework": "Python 3.10+ (stdlib only)",
+  "difficulty": "Beginner",
+  "description": "Sorts files in a folder into Images/Videos/Docs/Archives/Code/Other subfolders. Dry-run by default; never overwrites (adds a numeric suffix).",
+  "files": [
+    "file-organizer.py"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/python/file-organizer"
+}

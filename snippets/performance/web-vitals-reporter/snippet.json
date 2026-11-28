@@ -1,0 +1,17 @@
+{
+  "id": "CVX-PERF-002",
+  "name": "Web Vitals Reporter (no dependency)",
+  "category": "performance",
+  "slug": "web-vitals-reporter",
+  "language": "JavaScript",
+  "framework": "ES module (browser)",
+  "difficulty": "Intermediate",
+  "description": "Collects LCP, CLS and INP-approximation with PerformanceObserver and sends via `sendBeacon` when the page is hidden.",
+  "files": [
+    "web-vitals-reporter.js"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": true,
+  "path": "snippets/performance/web-vitals-reporter"
+}

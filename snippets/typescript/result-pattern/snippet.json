@@ -1,0 +1,17 @@
+{
+  "id": "CVX-TS-001",
+  "name": "Result<T,E> Pattern",
+  "category": "typescript",
+  "slug": "result-pattern",
+  "language": "TypeScript",
+  "framework": "Framework-independent",
+  "difficulty": "Intermediate",
+  "description": "Rust-style `Result` type with `ok`, `err`, `map`, `mapErr`, `unwrapOr`, and `tryCatch` / `tryCatchAsync` helpers for explicit error handling.",
+  "files": [
+    "result-pattern.ts"
+  ],
+  "dependencies": [],
+  "version": "1.0.0",
+  "cdn": false,
+  "path": "snippets/typescript/result-pattern"
+}
