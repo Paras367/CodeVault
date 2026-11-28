@@ -40,7 +40,7 @@ None known beyond the notes in the source.
 Yes. Pin a version tag:
 
 ```
-https://cdn.jsdelivr.net/gh/USERNAME/REPOSITORY@1.0.0/snippets/animation/magnetic-button/magnetic-button.js
+https://cdn.jsdelivr.net/gh/Paras367/CodeVault/snippets/animation/magnetic-button/magnetic-button.js
 ```
 
 ## Copy / paste
