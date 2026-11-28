@@ -2,10 +2,7 @@
 version: 2
 
 updates:
-  # =========================================================
-  # NPM — Node.js, JavaScript, TypeScript & framework projects
-  # Scans root, snippets, examples and demos
-  # =========================================================
+
   - package-ecosystem: "npm"
     directories:
       - "/"
