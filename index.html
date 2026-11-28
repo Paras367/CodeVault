@@ -22,7 +22,7 @@ a{color:var(--haldi)}
 :focus-visible{outline:3px solid var(--haldi);outline-offset:2px}
 .w{width:min(100% - 2rem,1120px);margin-inline:auto}
 .sr{position:absolute;left:-999px}.sr:focus{left:1rem;top:1rem;background:var(--haldi);color:#000;padding:.5rem;z-index:99}
-/* block-print border strip: the one decorative motif */
+
 .print{height:14px;background:repeating-linear-gradient(90deg,var(--haldi) 0 14px,var(--ink) 14px 20px,var(--madder) 20px 34px,var(--ink) 34px 40px)}
 header.top{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:1rem 0}
 .brand{font:800 1.25rem var(--sans);color:var(--text);text-decoration:none;letter-spacing:-.02em}
@@ -159,8 +159,8 @@ footer{margin-top:3rem;padding:2rem 0 3rem;color:var(--dim);font-size:.92rem;tex
 
 <script>
 "use strict";
-/* ---- configuration: change these two lines if your repo lives elsewhere ---- */
-const OWNER = "Paras367", REPO = "CyberVex-CodeVault";
+
+const OWNER = "Paras367", REPO = "CodeVault";
 
 const $ = (s, r = document) => r.querySelector(s);
 const el = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h !== undefined) e.innerHTML = h; return e; };
