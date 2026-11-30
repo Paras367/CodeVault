@@ -11,8 +11,8 @@ python3 -m http.server 8000      # from this folder
 # open http://localhost:8000/demos/
 ```
 
-- Browse everything: [INDEX.md](INDEX.md) or `SNIPPET-CATALOG.json`
-- Live demos: `demos/index.html` (searchable catalog, CSS, animation and component pages)
+- Browse everything: [INDEX.md](INDEX.md) or `SNIPPET-CATALOG.json` or [Main Page](https://paras367.github.io/CodeVault/)
+- Live demos: `demos/index.html` (searchable catalog, CSS, animation and component pages) or [Demos Live Page](https://paras367.github.io/CodeVault/demos/)
 - How to use: [docs/getting-started.md](docs/getting-started.md), [docs/usage-guide.md](docs/usage-guide.md)
 - CDN usage: [docs/cdn-guide.md](docs/cdn-guide.md)
 - Third-party libraries: [docs/library-dependencies.md](docs/library-dependencies.md)
